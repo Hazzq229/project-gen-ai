@@ -1,0 +1,678 @@
+fileFormatVersion: 2
+guid: 801f008a550091ccbafb4945ef7df31d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7067870861814612968
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_0
+  - first:
+      213: -4226917252148961692
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_1
+  - first:
+      213: 4088807471821433835
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_2
+  - first:
+      213: 650233109544555296
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_3
+  - first:
+      213: 4155643967239236092
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_4
+  - first:
+      213: -9192597684798209305
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_5
+  - first:
+      213: 4153194083695909953
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_6
+  - first:
+      213: 5347659499781445914
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_7
+  - first:
+      213: 726355749953134537
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_8
+  - first:
+      213: -8692930569702235626
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_9
+  - first:
+      213: -913000311749120084
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_10
+  - first:
+      213: -4085128937461797571
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_11
+  - first:
+      213: -913285541126037252
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_12
+  - first:
+      213: 2629256858328684595
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_13
+  - first:
+      213: -7074311426687828849
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_14
+  - first:
+      213: 6158283882717145227
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_15
+  - first:
+      213: -8846106615777251877
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_16
+  - first:
+      213: -4715072069563564130
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_17
+  - first:
+      213: -1832703027647457505
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_18
+  - first:
+      213: -182540032440341449
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_19
+  - first:
+      213: -3104208592653484215
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_20
+  - first:
+      213: 4868042412221787457
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_21
+  - first:
+      213: 3066913150623355526
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_22
+  - first:
+      213: -8791451637265122779
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_23
+  - first:
+      213: -2988953404814113247
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_24
+  - first:
+      213: -1738344181558001350
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_25
+  - first:
+      213: 5947037041643627478
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_26
+  - first:
+      213: 4641953261767485869
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_27
+  - first:
+      213: 7546907517006398474
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_28
+  - first:
+      213: 3471950868382246225
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_29
+  - first:
+      213: 3549700559183746720
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_30
+  - first:
+      213: 8853060404284772415
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_31
+  - first:
+      213: -878916499513191553
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_32
+  - first:
+      213: 676557140216121051
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_33
+  - first:
+      213: -5646974623346720756
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_34
+  - first:
+      213: -900527419401579238
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_35
+  - first:
+      213: 464744379632098972
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_36
+  - first:
+      213: 7084801769285283832
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_37
+  - first:
+      213: -764109149810341808
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_38
+  - first:
+      213: -9068624790165035921
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_39
+  - first:
+      213: -3956303105546013848
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_40
+  - first:
+      213: -7012391574124623631
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_41
+  - first:
+      213: -6105267378239792928
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_42
+  - first:
+      213: 8179359805152885956
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_43
+  - first:
+      213: 5303484181324422929
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_44
+  - first:
+      213: -7299869493967077609
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_45
+  - first:
+      213: -338462459791726549
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_46
+  - first:
+      213: -3033016099495489383
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_47
+  - first:
+      213: 8454793287464442142
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_48
+  - first:
+      213: -5176978885010845507
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_49
+  - first:
+      213: -3559554078351228330
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_50
+  - first:
+      213: -7661458897627359277
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_51
+  - first:
+      213: 970327247443149702
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_52
+  - first:
+      213: -4978309060677474223
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_53
+  - first:
+      213: 5059500213093710340
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_54
+  - first:
+      213: 4026962664117128165
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_55
+  - first:
+      213: -8928002293149081711
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_56
+  - first:
+      213: -4192453061017189348
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_57
+  - first:
+      213: 5714854109208783775
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_58
+  - first:
+      213: -3016849729376603043
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_59
+  - first:
+      213: -8230312029056452513
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_60
+  - first:
+      213: -1161379172374595489
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_61
+  - first:
+      213: 3466774514061154933
+    second: scrap rush arena_progress bar effect_ver 1-Photoroom_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: scrap rush arena_progress bar effect_ver 1-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 352
+        width: 56
+        height: 733
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81cb43bf5e0e9ed90800000000000000
+      internalID: -7067870861814612968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_progress bar effect_ver 1-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1102
+        width: 232
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e246823c155d6080800000000000000
+      internalID: -9192597684798209305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_progress bar effect_ver 1-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 931
+        width: 390
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf6f52cd0f5453f0800000000000000
+      internalID: -913000311749120084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_progress bar effect_ver 1-Photoroom_17
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 741
+        width: 178
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f3c4b2fe2b09eb0800000000000000
+      internalID: -4715072069563564130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_progress bar effect_ver 1-Photoroom_24
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 763
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1264cd7e6ba1586d0800000000000000
+      internalID: -2988953404814113247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_progress bar effect_ver 1-Photoroom_25
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 756
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a314ed05d2920e7e0800000000000000
+      internalID: -1738344181558001350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_progress bar effect_ver 1-Photoroom_26
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 706
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3224d3eae188250800000000000000
+      internalID: 5947037041643627478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_progress bar effect_ver 1-Photoroom_27
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 697
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9ed9fb5e78b6040800000000000000
+      internalID: 4641953261767485869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_progress bar effect_ver 1-Photoroom_29
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 550
+        width: 173
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155688b6be8de2030800000000000000
+      internalID: 3471950868382246225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_progress bar effect_ver 1-Photoroom_30
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 565
+        width: 123
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a61729f9d1134130800000000000000
+      internalID: 3549700559183746720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_progress bar effect_ver 1-Photoroom_34
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 360
+        width: 160
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0006cfbf7ae1a1b0800000000000000
+      internalID: -5646974623346720756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_progress bar effect_ver 1-Photoroom_51
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 37
+        width: 493
+        height: 269
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d75aa989b70da590800000000000000
+      internalID: -7661458897627359277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_progress bar effect_ver 1-Photoroom_60
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 64
+        width: 134
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58377dc0de08cd80800000000000000
+      internalID: -8230312029056452513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_progress bar effect_ver 1-Photoroom_63
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1086
+        width: 50
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa87771dff371f780bfcafb45b43cddd
+      internalID: -1032319040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 46cadda16161ed77fa83d105ab2a6345
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      scrap rush arena_progress bar effect_ver 1-Photoroom_0: -7067870861814612968
+      scrap rush arena_progress bar effect_ver 1-Photoroom_1: -4226917252148961692
+      scrap rush arena_progress bar effect_ver 1-Photoroom_10: -913000311749120084
+      scrap rush arena_progress bar effect_ver 1-Photoroom_11: -4085128937461797571
+      scrap rush arena_progress bar effect_ver 1-Photoroom_12: -913285541126037252
+      scrap rush arena_progress bar effect_ver 1-Photoroom_13: 2629256858328684595
+      scrap rush arena_progress bar effect_ver 1-Photoroom_14: -7074311426687828849
+      scrap rush arena_progress bar effect_ver 1-Photoroom_15: 6158283882717145227
+      scrap rush arena_progress bar effect_ver 1-Photoroom_16: -8846106615777251877
+      scrap rush arena_progress bar effect_ver 1-Photoroom_17: -4715072069563564130
+      scrap rush arena_progress bar effect_ver 1-Photoroom_18: -1832703027647457505
+      scrap rush arena_progress bar effect_ver 1-Photoroom_19: -182540032440341449
+      scrap rush arena_progress bar effect_ver 1-Photoroom_2: 4088807471821433835
+      scrap rush arena_progress bar effect_ver 1-Photoroom_20: -3104208592653484215
+      scrap rush arena_progress bar effect_ver 1-Photoroom_21: 4868042412221787457
+      scrap rush arena_progress bar effect_ver 1-Photoroom_22: 3066913150623355526
+      scrap rush arena_progress bar effect_ver 1-Photoroom_23: -8791451637265122779
+      scrap rush arena_progress bar effect_ver 1-Photoroom_24: -2988953404814113247
+      scrap rush arena_progress bar effect_ver 1-Photoroom_25: -1738344181558001350
+      scrap rush arena_progress bar effect_ver 1-Photoroom_26: 5947037041643627478
+      scrap rush arena_progress bar effect_ver 1-Photoroom_27: 4641953261767485869
+      scrap rush arena_progress bar effect_ver 1-Photoroom_28: 7546907517006398474
+      scrap rush arena_progress bar effect_ver 1-Photoroom_29: 3471950868382246225
+      scrap rush arena_progress bar effect_ver 1-Photoroom_3: 650233109544555296
+      scrap rush arena_progress bar effect_ver 1-Photoroom_30: 3549700559183746720
+      scrap rush arena_progress bar effect_ver 1-Photoroom_31: 8853060404284772415
+      scrap rush arena_progress bar effect_ver 1-Photoroom_32: -878916499513191553
+      scrap rush arena_progress bar effect_ver 1-Photoroom_33: 676557140216121051
+      scrap rush arena_progress bar effect_ver 1-Photoroom_34: -5646974623346720756
+      scrap rush arena_progress bar effect_ver 1-Photoroom_35: -900527419401579238
+      scrap rush arena_progress bar effect_ver 1-Photoroom_36: 464744379632098972
+      scrap rush arena_progress bar effect_ver 1-Photoroom_37: 7084801769285283832
+      scrap rush arena_progress bar effect_ver 1-Photoroom_38: -764109149810341808
+      scrap rush arena_progress bar effect_ver 1-Photoroom_39: -9068624790165035921
+      scrap rush arena_progress bar effect_ver 1-Photoroom_4: 4155643967239236092
+      scrap rush arena_progress bar effect_ver 1-Photoroom_40: -3956303105546013848
+      scrap rush arena_progress bar effect_ver 1-Photoroom_41: -7012391574124623631
+      scrap rush arena_progress bar effect_ver 1-Photoroom_42: -6105267378239792928
+      scrap rush arena_progress bar effect_ver 1-Photoroom_43: 8179359805152885956
+      scrap rush arena_progress bar effect_ver 1-Photoroom_44: 5303484181324422929
+      scrap rush arena_progress bar effect_ver 1-Photoroom_45: -7299869493967077609
+      scrap rush arena_progress bar effect_ver 1-Photoroom_46: -338462459791726549
+      scrap rush arena_progress bar effect_ver 1-Photoroom_47: -3033016099495489383
+      scrap rush arena_progress bar effect_ver 1-Photoroom_48: 8454793287464442142
+      scrap rush arena_progress bar effect_ver 1-Photoroom_49: -5176978885010845507
+      scrap rush arena_progress bar effect_ver 1-Photoroom_5: -9192597684798209305
+      scrap rush arena_progress bar effect_ver 1-Photoroom_50: -3559554078351228330
+      scrap rush arena_progress bar effect_ver 1-Photoroom_51: -7661458897627359277
+      scrap rush arena_progress bar effect_ver 1-Photoroom_52: 970327247443149702
+      scrap rush arena_progress bar effect_ver 1-Photoroom_53: -4978309060677474223
+      scrap rush arena_progress bar effect_ver 1-Photoroom_54: 5059500213093710340
+      scrap rush arena_progress bar effect_ver 1-Photoroom_55: 4026962664117128165
+      scrap rush arena_progress bar effect_ver 1-Photoroom_56: -8928002293149081711
+      scrap rush arena_progress bar effect_ver 1-Photoroom_57: -4192453061017189348
+      scrap rush arena_progress bar effect_ver 1-Photoroom_58: 5714854109208783775
+      scrap rush arena_progress bar effect_ver 1-Photoroom_59: -3016849729376603043
+      scrap rush arena_progress bar effect_ver 1-Photoroom_6: 4153194083695909953
+      scrap rush arena_progress bar effect_ver 1-Photoroom_60: -8230312029056452513
+      scrap rush arena_progress bar effect_ver 1-Photoroom_61: -1161379172374595489
+      scrap rush arena_progress bar effect_ver 1-Photoroom_62: 3466774514061154933
+      scrap rush arena_progress bar effect_ver 1-Photoroom_63: -1032319040
+      scrap rush arena_progress bar effect_ver 1-Photoroom_7: 5347659499781445914
+      scrap rush arena_progress bar effect_ver 1-Photoroom_8: 726355749953134537
+      scrap rush arena_progress bar effect_ver 1-Photoroom_9: -8692930569702235626
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

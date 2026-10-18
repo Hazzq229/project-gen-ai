@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a372bee279526782f90b5a3baf32da0e, type: 3}
+  m_Name: SpikeRaiderEncounter_01
+  m_EditorClassIdentifier: Assembly-CSharp::RaceEncounterData
+  spawnDistance: 2500
+  enemyPrefab: {fileID: 5550459386117496358, guid: ad0f9fb1f5e36cfc593ac20fcb7224f2, type: 3}
+  enemyID: SpikeRaider_01
+  enemyType: 1
+  horizontalLane: -15
+  forwardSpeed: 70
+  health: 2
+  scoreReward: 300
+  isProgressBlocker: 1

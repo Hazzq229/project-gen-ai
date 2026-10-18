@@ -1,0 +1,367 @@
+fileFormatVersion: 2
+guid: 774cd5dae10c6cd5287f28b23c5533b8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5172324228169924
+    second: scrap rush arena_race hud_ver 2-Photoroom_0
+  - first:
+      213: 8578650059747511030
+    second: scrap rush arena_race hud_ver 2-Photoroom_1
+  - first:
+      213: -6218024757823893290
+    second: scrap rush arena_race hud_ver 2-Photoroom_2
+  - first:
+      213: -2432319365570632721
+    second: scrap rush arena_race hud_ver 2-Photoroom_3
+  - first:
+      213: -7796916431234450074
+    second: scrap rush arena_race hud_ver 2-Photoroom_4
+  - first:
+      213: 2200516874248176358
+    second: scrap rush arena_race hud_ver 2-Photoroom_5
+  - first:
+      213: 1269921975953082146
+    second: scrap rush arena_race hud_ver 2-Photoroom_6
+  - first:
+      213: 3860494089681813956
+    second: scrap rush arena_race hud_ver 2-Photoroom_7
+  - first:
+      213: -1162780016128945826
+    second: scrap rush arena_race hud_ver 2-Photoroom_8
+  - first:
+      213: 1200606259410409757
+    second: scrap rush arena_race hud_ver 2-Photoroom_9
+  - first:
+      213: 3343922698167643496
+    second: scrap rush arena_race hud_ver 2-Photoroom_10
+  - first:
+      213: -2289134543210333598
+    second: scrap rush arena_race hud_ver 2-Photoroom_11
+  - first:
+      213: -8626460859896714997
+    second: scrap rush arena_race hud_ver 2-Photoroom_12
+  - first:
+      213: 5542270806161010494
+    second: scrap rush arena_race hud_ver 2-Photoroom_13
+  - first:
+      213: 8056758274966762431
+    second: scrap rush arena_race hud_ver 2-Photoroom_14
+  - first:
+      213: -8788838361958661869
+    second: scrap rush arena_race hud_ver 2-Photoroom_15
+  - first:
+      213: 2510665797719887718
+    second: scrap rush arena_race hud_ver 2-Photoroom_16
+  - first:
+      213: -5148616444351359512
+    second: scrap rush arena_race hud_ver 2-Photoroom_17
+  - first:
+      213: -6961576976342162560
+    second: scrap rush arena_race hud_ver 2-Photoroom_18
+  - first:
+      213: 1822661882922109682
+    second: scrap rush arena_race hud_ver 2-Photoroom_19
+  - first:
+      213: 1235807753356052200
+    second: scrap rush arena_race hud_ver 2-Photoroom_20
+  - first:
+      213: -835046614405080560
+    second: scrap rush arena_race hud_ver 2-Photoroom_21
+  - first:
+      213: -1223338828470007026
+    second: scrap rush arena_race hud_ver 2-Photoroom_22
+  - first:
+      213: 5224854876335195527
+    second: scrap rush arena_race hud_ver 2-Photoroom_23
+  - first:
+      213: -5748808567537757524
+    second: scrap rush arena_race hud_ver 2-Photoroom_24
+  - first:
+      213: -3159921722299868020
+    second: scrap rush arena_race hud_ver 2-Photoroom_25
+  - first:
+      213: 4453727874388688323
+    second: scrap rush arena_race hud_ver 2-Photoroom_26
+  - first:
+      213: 3384572451150637605
+    second: scrap rush arena_race hud_ver 2-Photoroom_27
+  - first:
+      213: 3281832620363768172
+    second: scrap rush arena_race hud_ver 2-Photoroom_28
+  - first:
+      213: 8151964228580057022
+    second: scrap rush arena_race hud_ver 2-Photoroom_29
+  - first:
+      213: -6563706231765229658
+    second: scrap rush arena_race hud_ver 2-Photoroom_30
+  - first:
+      213: 4564057247801534818
+    second: scrap rush arena_race hud_ver 2-Photoroom_31
+  - first:
+      213: 8708470271244827167
+    second: scrap rush arena_race hud_ver 2-Photoroom_32
+  - first:
+      213: 4794638320701364131
+    second: scrap rush arena_race hud_ver 2-Photoroom_33
+  - first:
+      213: -2518530946085340588
+    second: scrap rush arena_race hud_ver 2-Photoroom_34
+  - first:
+      213: -8324582249107025407
+    second: scrap rush arena_race hud_ver 2-Photoroom_35
+  - first:
+      213: -8778129729223275240
+    second: scrap rush arena_race hud_ver 2-Photoroom_36
+  - first:
+      213: 2797621480189223035
+    second: scrap rush arena_race hud_ver 2-Photoroom_37
+  - first:
+      213: 5896415611896410251
+    second: scrap rush arena_race hud_ver 2-Photoroom_38
+  - first:
+      213: 6126806540839887479
+    second: scrap rush arena_race hud_ver 2-Photoroom_39
+  - first:
+      213: -2365292255030046131
+    second: scrap rush arena_race hud_ver 2-Photoroom_40
+  - first:
+      213: 526101417581930477
+    second: scrap rush arena_race hud_ver 2-Photoroom_41
+  - first:
+      213: -4001865855129313538
+    second: scrap rush arena_race hud_ver 2-Photoroom_42
+  - first:
+      213: 4975157496669071538
+    second: scrap rush arena_race hud_ver 2-Photoroom_43
+  - first:
+      213: -391364286205528664
+    second: scrap rush arena_race hud_ver 2-Photoroom_44
+  - first:
+      213: -6880915525397813276
+    second: scrap rush arena_race hud_ver 2-Photoroom_45
+  - first:
+      213: -5678964198457082440
+    second: scrap rush arena_race hud_ver 2-Photoroom_46
+  - first:
+      213: 8914440388066992881
+    second: scrap rush arena_race hud_ver 2-Photoroom_47
+  - first:
+      213: -4988010393020723886
+    second: scrap rush arena_race hud_ver 2-Photoroom_48
+  - first:
+      213: -2787249204478228523
+    second: scrap rush arena_race hud_ver 2-Photoroom_49
+  - first:
+      213: 2220972439826095126
+    second: scrap rush arena_race hud_ver 2-Photoroom_50
+  - first:
+      213: 5479814586857270489
+    second: scrap rush arena_race hud_ver 2-Photoroom_51
+  - first:
+      213: 4224449576838868496
+    second: scrap rush arena_race hud_ver 2-Photoroom_52
+  - first:
+      213: -7862264189703078797
+    second: scrap rush arena_race hud_ver 2-Photoroom_53
+  - first:
+      213: -6545496015831408337
+    second: scrap rush arena_race hud_ver 2-Photoroom_54
+  - first:
+      213: -2588407618155289470
+    second: scrap rush arena_race hud_ver 2-Photoroom_55
+  - first:
+      213: -297722133298899298
+    second: scrap rush arena_race hud_ver 2-Photoroom_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: scrap rush arena_race hud_ver 2-Photoroom_20
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1027
+        width: 1275
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e60675aa98762110800000000000000
+      internalID: 1235807753356052200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b10039764f0694903b770c5d43ec5546
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      scrap rush arena_race hud_ver 2-Photoroom_0: -5172324228169924
+      scrap rush arena_race hud_ver 2-Photoroom_1: 8578650059747511030
+      scrap rush arena_race hud_ver 2-Photoroom_10: 3343922698167643496
+      scrap rush arena_race hud_ver 2-Photoroom_11: -2289134543210333598
+      scrap rush arena_race hud_ver 2-Photoroom_12: -8626460859896714997
+      scrap rush arena_race hud_ver 2-Photoroom_13: 5542270806161010494
+      scrap rush arena_race hud_ver 2-Photoroom_14: 8056758274966762431
+      scrap rush arena_race hud_ver 2-Photoroom_15: -8788838361958661869
+      scrap rush arena_race hud_ver 2-Photoroom_16: 2510665797719887718
+      scrap rush arena_race hud_ver 2-Photoroom_17: -5148616444351359512
+      scrap rush arena_race hud_ver 2-Photoroom_18: -6961576976342162560
+      scrap rush arena_race hud_ver 2-Photoroom_19: 1822661882922109682
+      scrap rush arena_race hud_ver 2-Photoroom_2: -6218024757823893290
+      scrap rush arena_race hud_ver 2-Photoroom_20: 1235807753356052200
+      scrap rush arena_race hud_ver 2-Photoroom_21: -835046614405080560
+      scrap rush arena_race hud_ver 2-Photoroom_22: -1223338828470007026
+      scrap rush arena_race hud_ver 2-Photoroom_23: 5224854876335195527
+      scrap rush arena_race hud_ver 2-Photoroom_24: -5748808567537757524
+      scrap rush arena_race hud_ver 2-Photoroom_25: -3159921722299868020
+      scrap rush arena_race hud_ver 2-Photoroom_26: 4453727874388688323
+      scrap rush arena_race hud_ver 2-Photoroom_27: 3384572451150637605
+      scrap rush arena_race hud_ver 2-Photoroom_28: 3281832620363768172
+      scrap rush arena_race hud_ver 2-Photoroom_29: 8151964228580057022
+      scrap rush arena_race hud_ver 2-Photoroom_3: -2432319365570632721
+      scrap rush arena_race hud_ver 2-Photoroom_30: -6563706231765229658
+      scrap rush arena_race hud_ver 2-Photoroom_31: 4564057247801534818
+      scrap rush arena_race hud_ver 2-Photoroom_32: 8708470271244827167
+      scrap rush arena_race hud_ver 2-Photoroom_33: 4794638320701364131
+      scrap rush arena_race hud_ver 2-Photoroom_34: -2518530946085340588
+      scrap rush arena_race hud_ver 2-Photoroom_35: -8324582249107025407
+      scrap rush arena_race hud_ver 2-Photoroom_36: -8778129729223275240
+      scrap rush arena_race hud_ver 2-Photoroom_37: 2797621480189223035
+      scrap rush arena_race hud_ver 2-Photoroom_38: 5896415611896410251
+      scrap rush arena_race hud_ver 2-Photoroom_39: 6126806540839887479
+      scrap rush arena_race hud_ver 2-Photoroom_4: -7796916431234450074
+      scrap rush arena_race hud_ver 2-Photoroom_40: -2365292255030046131
+      scrap rush arena_race hud_ver 2-Photoroom_41: 526101417581930477
+      scrap rush arena_race hud_ver 2-Photoroom_42: -4001865855129313538
+      scrap rush arena_race hud_ver 2-Photoroom_43: 4975157496669071538
+      scrap rush arena_race hud_ver 2-Photoroom_44: -391364286205528664
+      scrap rush arena_race hud_ver 2-Photoroom_45: -6880915525397813276
+      scrap rush arena_race hud_ver 2-Photoroom_46: -5678964198457082440
+      scrap rush arena_race hud_ver 2-Photoroom_47: 8914440388066992881
+      scrap rush arena_race hud_ver 2-Photoroom_48: -4988010393020723886
+      scrap rush arena_race hud_ver 2-Photoroom_49: -2787249204478228523
+      scrap rush arena_race hud_ver 2-Photoroom_5: 2200516874248176358
+      scrap rush arena_race hud_ver 2-Photoroom_50: 2220972439826095126
+      scrap rush arena_race hud_ver 2-Photoroom_51: 5479814586857270489
+      scrap rush arena_race hud_ver 2-Photoroom_52: 4224449576838868496
+      scrap rush arena_race hud_ver 2-Photoroom_53: -7862264189703078797
+      scrap rush arena_race hud_ver 2-Photoroom_54: -6545496015831408337
+      scrap rush arena_race hud_ver 2-Photoroom_55: -2588407618155289470
+      scrap rush arena_race hud_ver 2-Photoroom_56: -297722133298899298
+      scrap rush arena_race hud_ver 2-Photoroom_6: 1269921975953082146
+      scrap rush arena_race hud_ver 2-Photoroom_7: 3860494089681813956
+      scrap rush arena_race hud_ver 2-Photoroom_8: -1162780016128945826
+      scrap rush arena_race hud_ver 2-Photoroom_9: 1200606259410409757
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

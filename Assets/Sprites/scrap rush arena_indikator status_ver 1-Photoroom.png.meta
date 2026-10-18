@@ -1,0 +1,4667 @@
+fileFormatVersion: 2
+guid: d092d36f5acacab409b6ba4536358113
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1857470842073998536
+    second: scrap rush arena_indikator status_ver 1-Photoroom_0
+  - first:
+      213: 6980182589712162226
+    second: scrap rush arena_indikator status_ver 1-Photoroom_1
+  - first:
+      213: -2056042461297995757
+    second: scrap rush arena_indikator status_ver 1-Photoroom_2
+  - first:
+      213: -8185979350312402338
+    second: scrap rush arena_indikator status_ver 1-Photoroom_3
+  - first:
+      213: -6665629450402933675
+    second: scrap rush arena_indikator status_ver 1-Photoroom_4
+  - first:
+      213: -3695677179841670422
+    second: scrap rush arena_indikator status_ver 1-Photoroom_5
+  - first:
+      213: 992322702145772509
+    second: scrap rush arena_indikator status_ver 1-Photoroom_6
+  - first:
+      213: -895310965209865038
+    second: scrap rush arena_indikator status_ver 1-Photoroom_7
+  - first:
+      213: -2666533576446523602
+    second: scrap rush arena_indikator status_ver 1-Photoroom_8
+  - first:
+      213: -6426462432250674497
+    second: scrap rush arena_indikator status_ver 1-Photoroom_9
+  - first:
+      213: -1603140509272014722
+    second: scrap rush arena_indikator status_ver 1-Photoroom_10
+  - first:
+      213: 8172302739457207330
+    second: scrap rush arena_indikator status_ver 1-Photoroom_11
+  - first:
+      213: -4243847068429736779
+    second: scrap rush arena_indikator status_ver 1-Photoroom_12
+  - first:
+      213: 4656169702662395879
+    second: scrap rush arena_indikator status_ver 1-Photoroom_13
+  - first:
+      213: -2122533194801622502
+    second: scrap rush arena_indikator status_ver 1-Photoroom_14
+  - first:
+      213: -6638580169298328701
+    second: scrap rush arena_indikator status_ver 1-Photoroom_15
+  - first:
+      213: 725146515922406753
+    second: scrap rush arena_indikator status_ver 1-Photoroom_16
+  - first:
+      213: -5148401121859956748
+    second: scrap rush arena_indikator status_ver 1-Photoroom_17
+  - first:
+      213: -7525913486962134192
+    second: scrap rush arena_indikator status_ver 1-Photoroom_18
+  - first:
+      213: -7821197234855247867
+    second: scrap rush arena_indikator status_ver 1-Photoroom_19
+  - first:
+      213: 1719337343863140161
+    second: scrap rush arena_indikator status_ver 1-Photoroom_20
+  - first:
+      213: 3553597496423524257
+    second: scrap rush arena_indikator status_ver 1-Photoroom_21
+  - first:
+      213: -1798791027049304403
+    second: scrap rush arena_indikator status_ver 1-Photoroom_22
+  - first:
+      213: 324513127466412591
+    second: scrap rush arena_indikator status_ver 1-Photoroom_23
+  - first:
+      213: 2150108111115520011
+    second: scrap rush arena_indikator status_ver 1-Photoroom_24
+  - first:
+      213: 2671223351604231428
+    second: scrap rush arena_indikator status_ver 1-Photoroom_25
+  - first:
+      213: 7934301699982676480
+    second: scrap rush arena_indikator status_ver 1-Photoroom_26
+  - first:
+      213: 5784384182862612107
+    second: scrap rush arena_indikator status_ver 1-Photoroom_27
+  - first:
+      213: -3455916613492925950
+    second: scrap rush arena_indikator status_ver 1-Photoroom_28
+  - first:
+      213: 6513776836460530810
+    second: scrap rush arena_indikator status_ver 1-Photoroom_29
+  - first:
+      213: 883123965252010489
+    second: scrap rush arena_indikator status_ver 1-Photoroom_30
+  - first:
+      213: -9217019893760038061
+    second: scrap rush arena_indikator status_ver 1-Photoroom_31
+  - first:
+      213: 3770193111428918326
+    second: scrap rush arena_indikator status_ver 1-Photoroom_32
+  - first:
+      213: 5634748965865265940
+    second: scrap rush arena_indikator status_ver 1-Photoroom_33
+  - first:
+      213: -3629003187916990177
+    second: scrap rush arena_indikator status_ver 1-Photoroom_34
+  - first:
+      213: -813315049456136633
+    second: scrap rush arena_indikator status_ver 1-Photoroom_35
+  - first:
+      213: 8278197454941185277
+    second: scrap rush arena_indikator status_ver 1-Photoroom_36
+  - first:
+      213: 8813585865387365934
+    second: scrap rush arena_indikator status_ver 1-Photoroom_37
+  - first:
+      213: 8365250640481337439
+    second: scrap rush arena_indikator status_ver 1-Photoroom_38
+  - first:
+      213: -6175597530371433526
+    second: scrap rush arena_indikator status_ver 1-Photoroom_39
+  - first:
+      213: -9057573994602873076
+    second: scrap rush arena_indikator status_ver 1-Photoroom_40
+  - first:
+      213: 3048737875134049901
+    second: scrap rush arena_indikator status_ver 1-Photoroom_41
+  - first:
+      213: -3128963217325022248
+    second: scrap rush arena_indikator status_ver 1-Photoroom_42
+  - first:
+      213: -1586208335933732916
+    second: scrap rush arena_indikator status_ver 1-Photoroom_43
+  - first:
+      213: -7061924181290927303
+    second: scrap rush arena_indikator status_ver 1-Photoroom_44
+  - first:
+      213: 2270968346516871563
+    second: scrap rush arena_indikator status_ver 1-Photoroom_45
+  - first:
+      213: 1443336643747297970
+    second: scrap rush arena_indikator status_ver 1-Photoroom_46
+  - first:
+      213: -6996951580018446605
+    second: scrap rush arena_indikator status_ver 1-Photoroom_47
+  - first:
+      213: 3379045733270897281
+    second: scrap rush arena_indikator status_ver 1-Photoroom_48
+  - first:
+      213: -881734549125887597
+    second: scrap rush arena_indikator status_ver 1-Photoroom_49
+  - first:
+      213: 8263590264171381942
+    second: scrap rush arena_indikator status_ver 1-Photoroom_50
+  - first:
+      213: 3727749238667842357
+    second: scrap rush arena_indikator status_ver 1-Photoroom_51
+  - first:
+      213: -2589661866462136511
+    second: scrap rush arena_indikator status_ver 1-Photoroom_52
+  - first:
+      213: 4025372824163749991
+    second: scrap rush arena_indikator status_ver 1-Photoroom_53
+  - first:
+      213: -5742812592003950094
+    second: scrap rush arena_indikator status_ver 1-Photoroom_54
+  - first:
+      213: -9183678633332038640
+    second: scrap rush arena_indikator status_ver 1-Photoroom_55
+  - first:
+      213: -7572309966887079671
+    second: scrap rush arena_indikator status_ver 1-Photoroom_56
+  - first:
+      213: -8627583182948610215
+    second: scrap rush arena_indikator status_ver 1-Photoroom_57
+  - first:
+      213: -7673362647420933920
+    second: scrap rush arena_indikator status_ver 1-Photoroom_58
+  - first:
+      213: 2740005262737284933
+    second: scrap rush arena_indikator status_ver 1-Photoroom_59
+  - first:
+      213: -4458763302268477640
+    second: scrap rush arena_indikator status_ver 1-Photoroom_60
+  - first:
+      213: 3745266836251278608
+    second: scrap rush arena_indikator status_ver 1-Photoroom_61
+  - first:
+      213: -5237407186398770534
+    second: scrap rush arena_indikator status_ver 1-Photoroom_62
+  - first:
+      213: -4353954618406165616
+    second: scrap rush arena_indikator status_ver 1-Photoroom_63
+  - first:
+      213: -8832980195223989790
+    second: scrap rush arena_indikator status_ver 1-Photoroom_64
+  - first:
+      213: -1944422147030990287
+    second: scrap rush arena_indikator status_ver 1-Photoroom_65
+  - first:
+      213: -4576502859604155087
+    second: scrap rush arena_indikator status_ver 1-Photoroom_66
+  - first:
+      213: 8580955692933751352
+    second: scrap rush arena_indikator status_ver 1-Photoroom_67
+  - first:
+      213: -8175603261332865749
+    second: scrap rush arena_indikator status_ver 1-Photoroom_68
+  - first:
+      213: -7768386939805292880
+    second: scrap rush arena_indikator status_ver 1-Photoroom_69
+  - first:
+      213: 2462949094015106765
+    second: scrap rush arena_indikator status_ver 1-Photoroom_70
+  - first:
+      213: -457366321844834629
+    second: scrap rush arena_indikator status_ver 1-Photoroom_71
+  - first:
+      213: -4315587656330019074
+    second: scrap rush arena_indikator status_ver 1-Photoroom_72
+  - first:
+      213: -8851601414197419130
+    second: scrap rush arena_indikator status_ver 1-Photoroom_73
+  - first:
+      213: -2718685685829316231
+    second: scrap rush arena_indikator status_ver 1-Photoroom_74
+  - first:
+      213: 9185153226508170765
+    second: scrap rush arena_indikator status_ver 1-Photoroom_75
+  - first:
+      213: -3465502275966439737
+    second: scrap rush arena_indikator status_ver 1-Photoroom_76
+  - first:
+      213: -9015016722209821665
+    second: scrap rush arena_indikator status_ver 1-Photoroom_77
+  - first:
+      213: -2576782225364872782
+    second: scrap rush arena_indikator status_ver 1-Photoroom_78
+  - first:
+      213: -2742983307587976041
+    second: scrap rush arena_indikator status_ver 1-Photoroom_79
+  - first:
+      213: -6185293384285251918
+    second: scrap rush arena_indikator status_ver 1-Photoroom_80
+  - first:
+      213: -5695687554093994080
+    second: scrap rush arena_indikator status_ver 1-Photoroom_81
+  - first:
+      213: -6476013441944544060
+    second: scrap rush arena_indikator status_ver 1-Photoroom_82
+  - first:
+      213: -2691258849921540675
+    second: scrap rush arena_indikator status_ver 1-Photoroom_83
+  - first:
+      213: -3269903543634508292
+    second: scrap rush arena_indikator status_ver 1-Photoroom_84
+  - first:
+      213: -3127081719698074481
+    second: scrap rush arena_indikator status_ver 1-Photoroom_85
+  - first:
+      213: 5717850393244519282
+    second: scrap rush arena_indikator status_ver 1-Photoroom_86
+  - first:
+      213: -1886412684864037660
+    second: scrap rush arena_indikator status_ver 1-Photoroom_87
+  - first:
+      213: 7100211792918232745
+    second: scrap rush arena_indikator status_ver 1-Photoroom_88
+  - first:
+      213: -7228413567886403650
+    second: scrap rush arena_indikator status_ver 1-Photoroom_89
+  - first:
+      213: 7017331508528061775
+    second: scrap rush arena_indikator status_ver 1-Photoroom_90
+  - first:
+      213: -3016601884212759891
+    second: scrap rush arena_indikator status_ver 1-Photoroom_91
+  - first:
+      213: -7995358113258978259
+    second: scrap rush arena_indikator status_ver 1-Photoroom_92
+  - first:
+      213: -3138688446253151392
+    second: scrap rush arena_indikator status_ver 1-Photoroom_93
+  - first:
+      213: 7370983661592399526
+    second: scrap rush arena_indikator status_ver 1-Photoroom_94
+  - first:
+      213: -7024650647393558639
+    second: scrap rush arena_indikator status_ver 1-Photoroom_95
+  - first:
+      213: -613363928623452682
+    second: scrap rush arena_indikator status_ver 1-Photoroom_96
+  - first:
+      213: -5998477572360378357
+    second: scrap rush arena_indikator status_ver 1-Photoroom_97
+  - first:
+      213: 5738519982291939356
+    second: scrap rush arena_indikator status_ver 1-Photoroom_98
+  - first:
+      213: 623042714045638958
+    second: scrap rush arena_indikator status_ver 1-Photoroom_99
+  - first:
+      213: 6052450681769726947
+    second: scrap rush arena_indikator status_ver 1-Photoroom_100
+  - first:
+      213: 13176582259555042
+    second: scrap rush arena_indikator status_ver 1-Photoroom_101
+  - first:
+      213: -1523924545939692648
+    second: scrap rush arena_indikator status_ver 1-Photoroom_102
+  - first:
+      213: 4548625592144711594
+    second: scrap rush arena_indikator status_ver 1-Photoroom_103
+  - first:
+      213: -707753969523048034
+    second: scrap rush arena_indikator status_ver 1-Photoroom_104
+  - first:
+      213: -3838784279215941345
+    second: scrap rush arena_indikator status_ver 1-Photoroom_105
+  - first:
+      213: 386443438671173339
+    second: scrap rush arena_indikator status_ver 1-Photoroom_106
+  - first:
+      213: -6854287961074083193
+    second: scrap rush arena_indikator status_ver 1-Photoroom_107
+  - first:
+      213: 7297302292781141271
+    second: scrap rush arena_indikator status_ver 1-Photoroom_108
+  - first:
+      213: -8810942259417218520
+    second: scrap rush arena_indikator status_ver 1-Photoroom_109
+  - first:
+      213: 7699636944429720043
+    second: scrap rush arena_indikator status_ver 1-Photoroom_110
+  - first:
+      213: 76649536098954568
+    second: scrap rush arena_indikator status_ver 1-Photoroom_111
+  - first:
+      213: 2982487870742197280
+    second: scrap rush arena_indikator status_ver 1-Photoroom_112
+  - first:
+      213: 773761349072206449
+    second: scrap rush arena_indikator status_ver 1-Photoroom_113
+  - first:
+      213: 1648369501794102252
+    second: scrap rush arena_indikator status_ver 1-Photoroom_114
+  - first:
+      213: -4566718062969540412
+    second: scrap rush arena_indikator status_ver 1-Photoroom_115
+  - first:
+      213: 7069976162302005781
+    second: scrap rush arena_indikator status_ver 1-Photoroom_116
+  - first:
+      213: 2661225641135419663
+    second: scrap rush arena_indikator status_ver 1-Photoroom_117
+  - first:
+      213: 3988744805805156295
+    second: scrap rush arena_indikator status_ver 1-Photoroom_118
+  - first:
+      213: 8792987113555957394
+    second: scrap rush arena_indikator status_ver 1-Photoroom_119
+  - first:
+      213: 676529477335816361
+    second: scrap rush arena_indikator status_ver 1-Photoroom_120
+  - first:
+      213: -1766618889876811008
+    second: scrap rush arena_indikator status_ver 1-Photoroom_121
+  - first:
+      213: -4884910473113438885
+    second: scrap rush arena_indikator status_ver 1-Photoroom_122
+  - first:
+      213: 5787845369434000812
+    second: scrap rush arena_indikator status_ver 1-Photoroom_123
+  - first:
+      213: 3029506071540311447
+    second: scrap rush arena_indikator status_ver 1-Photoroom_124
+  - first:
+      213: 5407789450073479978
+    second: scrap rush arena_indikator status_ver 1-Photoroom_125
+  - first:
+      213: 2987701082123836667
+    second: scrap rush arena_indikator status_ver 1-Photoroom_126
+  - first:
+      213: -2685324805460926194
+    second: scrap rush arena_indikator status_ver 1-Photoroom_127
+  - first:
+      213: 7737865059581867439
+    second: scrap rush arena_indikator status_ver 1-Photoroom_128
+  - first:
+      213: 2708545629197443126
+    second: scrap rush arena_indikator status_ver 1-Photoroom_129
+  - first:
+      213: 1765711005556528828
+    second: scrap rush arena_indikator status_ver 1-Photoroom_130
+  - first:
+      213: -7960960392015005741
+    second: scrap rush arena_indikator status_ver 1-Photoroom_131
+  - first:
+      213: 2184784680851874924
+    second: scrap rush arena_indikator status_ver 1-Photoroom_132
+  - first:
+      213: 1963317614103215607
+    second: scrap rush arena_indikator status_ver 1-Photoroom_133
+  - first:
+      213: 8863899431521626767
+    second: scrap rush arena_indikator status_ver 1-Photoroom_134
+  - first:
+      213: -189855908588629186
+    second: scrap rush arena_indikator status_ver 1-Photoroom_135
+  - first:
+      213: 3287749480641461511
+    second: scrap rush arena_indikator status_ver 1-Photoroom_136
+  - first:
+      213: 1470834468658821411
+    second: scrap rush arena_indikator status_ver 1-Photoroom_137
+  - first:
+      213: 8700831693597887284
+    second: scrap rush arena_indikator status_ver 1-Photoroom_138
+  - first:
+      213: -3970162065824865979
+    second: scrap rush arena_indikator status_ver 1-Photoroom_139
+  - first:
+      213: -8734420584230673864
+    second: scrap rush arena_indikator status_ver 1-Photoroom_140
+  - first:
+      213: -2824256478470634323
+    second: scrap rush arena_indikator status_ver 1-Photoroom_141
+  - first:
+      213: -6961287401673860983
+    second: scrap rush arena_indikator status_ver 1-Photoroom_142
+  - first:
+      213: -1049757756549373548
+    second: scrap rush arena_indikator status_ver 1-Photoroom_143
+  - first:
+      213: 346365686477064757
+    second: scrap rush arena_indikator status_ver 1-Photoroom_144
+  - first:
+      213: -4196232923795312961
+    second: scrap rush arena_indikator status_ver 1-Photoroom_145
+  - first:
+      213: -7113336066206335405
+    second: scrap rush arena_indikator status_ver 1-Photoroom_146
+  - first:
+      213: -4547098091386338202
+    second: scrap rush arena_indikator status_ver 1-Photoroom_147
+  - first:
+      213: 3101294149580295246
+    second: scrap rush arena_indikator status_ver 1-Photoroom_148
+  - first:
+      213: -4365969631413655995
+    second: scrap rush arena_indikator status_ver 1-Photoroom_149
+  - first:
+      213: 8193830462898664303
+    second: scrap rush arena_indikator status_ver 1-Photoroom_150
+  - first:
+      213: -2377064191197966721
+    second: scrap rush arena_indikator status_ver 1-Photoroom_151
+  - first:
+      213: 8643458291962250627
+    second: scrap rush arena_indikator status_ver 1-Photoroom_152
+  - first:
+      213: 4258685883992504419
+    second: scrap rush arena_indikator status_ver 1-Photoroom_153
+  - first:
+      213: 4524832069828326531
+    second: scrap rush arena_indikator status_ver 1-Photoroom_154
+  - first:
+      213: 3357301998495063548
+    second: scrap rush arena_indikator status_ver 1-Photoroom_155
+  - first:
+      213: -2620480678286063854
+    second: scrap rush arena_indikator status_ver 1-Photoroom_156
+  - first:
+      213: 4202783871175140960
+    second: scrap rush arena_indikator status_ver 1-Photoroom_157
+  - first:
+      213: 5397713882353779773
+    second: scrap rush arena_indikator status_ver 1-Photoroom_158
+  - first:
+      213: -820035144178702524
+    second: scrap rush arena_indikator status_ver 1-Photoroom_159
+  - first:
+      213: -3232942025895330173
+    second: scrap rush arena_indikator status_ver 1-Photoroom_160
+  - first:
+      213: 6803521832087889472
+    second: scrap rush arena_indikator status_ver 1-Photoroom_161
+  - first:
+      213: 4729591269425003824
+    second: scrap rush arena_indikator status_ver 1-Photoroom_162
+  - first:
+      213: 5313874297271313408
+    second: scrap rush arena_indikator status_ver 1-Photoroom_163
+  - first:
+      213: -8883390583116695444
+    second: scrap rush arena_indikator status_ver 1-Photoroom_164
+  - first:
+      213: -672662419452258822
+    second: scrap rush arena_indikator status_ver 1-Photoroom_165
+  - first:
+      213: -3486006051272310491
+    second: scrap rush arena_indikator status_ver 1-Photoroom_166
+  - first:
+      213: 6018825143098886274
+    second: scrap rush arena_indikator status_ver 1-Photoroom_167
+  - first:
+      213: 6772521656265590872
+    second: scrap rush arena_indikator status_ver 1-Photoroom_168
+  - first:
+      213: 1676139419642506687
+    second: scrap rush arena_indikator status_ver 1-Photoroom_169
+  - first:
+      213: 5678990988655687746
+    second: scrap rush arena_indikator status_ver 1-Photoroom_170
+  - first:
+      213: 8101042343918784701
+    second: scrap rush arena_indikator status_ver 1-Photoroom_171
+  - first:
+      213: -2415596058947628815
+    second: scrap rush arena_indikator status_ver 1-Photoroom_172
+  - first:
+      213: 1822587513211060933
+    second: scrap rush arena_indikator status_ver 1-Photoroom_173
+  - first:
+      213: -5901566023558966236
+    second: scrap rush arena_indikator status_ver 1-Photoroom_174
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2117
+        width: 218
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4677ab3ef07c910800000000000000
+      internalID: 1857470842073998536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 2116
+        width: 138
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bdd82f25179ed060800000000000000
+      internalID: 6980182589712162226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 2116
+        width: 179
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310963b56487773e0800000000000000
+      internalID: -2056042461297995757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 2287
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5242fde62f856e80800000000000000
+      internalID: -8185979350312402338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 2289
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554d954b45dee73a0800000000000000
+      internalID: -6665629450402933675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 2270
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2150b7f2156bcc0800000000000000
+      internalID: -3695677179841670422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 2116
+        width: 260
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb54f37d3075cd00800000000000000
+      internalID: 992322702145772509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 2124
+        width: 336
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b46723bb673393f0800000000000000
+      internalID: -895310965209865038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_8
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 2115
+        width: 182
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27c04217d19efad0800000000000000
+      internalID: -2666533576446523602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 2115
+        width: 251
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb24e4b777e90d6a0800000000000000
+      internalID: -6426462432250674497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 2247
+        width: 40
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e708dcb533080c9e0800000000000000
+      internalID: -1603140509272014722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_11
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 2192
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c6c46fa0ad96170800000000000000
+      internalID: 8172302739457207330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_12
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 2215
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4a92d7393da15c0800000000000000
+      internalID: -4243847068429736779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_13
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 2032
+        width: 149
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7d025dca90e9040800000000000000
+      internalID: 4656169702662395879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_14
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 2032
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12dfd31e4f3b82e0800000000000000
+      internalID: -2122533194801622502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_15
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 2032
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383450c32860fd3a0800000000000000
+      internalID: -6638580169298328701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_16
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 2032
+        width: 125
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16dcaab0aec301a00800000000000000
+      internalID: 725146515922406753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_17
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 2032
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff805205743d88b0800000000000000
+      internalID: -5148401121859956748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_18
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1797
+        width: 193
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053fc4fbe859e8790800000000000000
+      internalID: -7525913486962134192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_19
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 1792
+        width: 189
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5008f2aad86857390800000000000000
+      internalID: -7821197234855247867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_20
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1792
+        width: 191
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fa60e64305cd710800000000000000
+      internalID: 1719337343863140161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_21
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 1797
+        width: 176
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7aa01681ae05130800000000000000
+      internalID: 3553597496423524257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_22
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1797
+        width: 192
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daee09f57196907e0800000000000000
+      internalID: -1798791027049304403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_23
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 1792
+        width: 159
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a269758f6e08400800000000000000
+      internalID: 324513127466412591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_24
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 1797
+        width: 178
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b080abf6fe7b6dd10800000000000000
+      internalID: 2150108111115520011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_25
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 1797
+        width: 195
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d391c4c77121520800000000000000
+      internalID: 2671223351604231428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_26
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1553
+        width: 226
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002de30cb5d4c1e60800000000000000
+      internalID: 7934301699982676480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_27
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1554
+        width: 259
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b860aef64c2464050800000000000000
+      internalID: 5784384182862612107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_28
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 1553
+        width: 209
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a1267762e1a00d0800000000000000
+      internalID: -3455916613492925950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_29
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1552
+        width: 218
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7cc5637585956a50800000000000000
+      internalID: 6513776836460530810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_30
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 1716
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f10b71419c714c00800000000000000
+      internalID: 883123965252010489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_31
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 1741
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b69b09d31961080800000000000000
+      internalID: -9217019893760038061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_32
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 1733
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c6855d8aa625430800000000000000
+      internalID: 3770193111428918326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_33
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 1704
+        width: 56
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b16ec8456a23e40800000000000000
+      internalID: 5634748965865265940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_34
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 1558
+        width: 189
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19927fe3d033adc0800000000000000
+      internalID: -3629003187916990177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_35
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 1670
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e00ba854686b4f0800000000000000
+      internalID: -813315049456136633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_36
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1552
+        width: 276
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4ef4ab9b012e270800000000000000
+      internalID: 8278197454941185277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_37
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1633
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2651dfe5a5205a70800000000000000
+      internalID: 8813585865387365934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_38
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 1606
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50cff2f227571470800000000000000
+      internalID: 8365250640481337439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_39
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 1478
+        width: 14
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb5e6e04cedb4aa0800000000000000
+      internalID: -6175597530371433526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_40
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 1478
+        width: 44
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f31e4e0780d4280800000000000000
+      internalID: -9057573994602873076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_41
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1478
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ee4acc1fa4f4a20800000000000000
+      internalID: 3048737875134049901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_42
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 1478
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d324142880b394d0800000000000000
+      internalID: -3128963217325022248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_43
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1478
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc708ec2ce7acf9e0800000000000000
+      internalID: -1586208335933732916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_44
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1478
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93bb96f6f510ffd90800000000000000
+      internalID: -7061924181290927303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_45
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 1478
+        width: 42
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b895b46dda9148f10800000000000000
+      internalID: 2270968346516871563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_46
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1478
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2babcd5c703c70410800000000000000
+      internalID: 1443336643747297970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_47
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1478
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe64620c95d5ee90800000000000000
+      internalID: -6996951580018446605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_48
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 1478
+        width: 44
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18249630138c4ee20800000000000000
+      internalID: 3379045733270897281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_49
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 1478
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3998925691373c3f0800000000000000
+      internalID: -881734549125887597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_50
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 1478
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4cf49109b2ea270800000000000000
+      internalID: 8263590264171381942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_51
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 1478
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533978e9e20abb330800000000000000
+      internalID: 3727749238667842357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_52
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 1478
+        width: 111
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1473629c04caf0cd0800000000000000
+      internalID: -2589661866462136511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_53
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1263
+        width: 339
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7609ac8914ffcd730800000000000000
+      internalID: 4025372824163749991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_54
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 1235
+        width: 188
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9d6f1df5e6d40b0800000000000000
+      internalID: -5742812592003950094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_55
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 1236
+        width: 234
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01426e0b0f40d8080800000000000000
+      internalID: -9183678633332038640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_56
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 1236
+        width: 233
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901bb867430c9e690800000000000000
+      internalID: -7572309966887079671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_57
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 1379
+        width: 61
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95fc6365ecaa44880800000000000000
+      internalID: -8627583182948610215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_58
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 1240
+        width: 167
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e869bfc35db28590800000000000000
+      internalID: -7673362647420933920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_59
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 1235
+        width: 194
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f1820f444760620800000000000000
+      internalID: 2740005262737284933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_60
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 1362
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f5dbe666a4f12c0800000000000000
+      internalID: -4458763302268477640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_61
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 1352
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01dfec3285cd9f330800000000000000
+      internalID: 3745266836251278608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_62
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 1287
+        width: 41
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a8f96b9edf057b0800000000000000
+      internalID: -5237407186398770534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_63
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 1307
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093aab1c755a393c0800000000000000
+      internalID: -4353954618406165616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_64
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 1248
+        width: 65
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e11d93cf43fa6580800000000000000
+      internalID: -8832980195223989790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_65
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1018
+        width: 308
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132c0d8fb560405e0800000000000000
+      internalID: -1944422147030990287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_66
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 1151
+        width: 53
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1352cb385eefc70c0800000000000000
+      internalID: -4576502859604155087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_67
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 1181
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832aea62dbda51770800000000000000
+      internalID: 8580955692933751352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_68
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1121
+        width: 93
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2dbab7662c6a8e80800000000000000
+      internalID: -8175603261332865749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_69
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1032
+        width: 413
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b62f17ac35213490800000000000000
+      internalID: -7768386939805292880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_70
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1019
+        width: 171
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcef3a8d6272e2220800000000000000
+      internalID: 2462949094015106765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_71
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 1168
+        width: 51
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe2636e0cb17a9f0800000000000000
+      internalID: -457366321844834629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_72
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 1168
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe736b34e3fb14c0800000000000000
+      internalID: -4315587656330019074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_73
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1062
+        width: 126
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683ea6d596bc82580800000000000000
+      internalID: -8851601414197419130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_74
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 1019
+        width: 98
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9715430e5c9454ad0800000000000000
+      internalID: -2718685685829316231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_75
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 1155
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d067d89c138387f70800000000000000
+      internalID: 9185153226508170765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_76
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1103
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce66b08a0018efc0800000000000000
+      internalID: -3465502275966439737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_77
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 1056
+        width: 72
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c2a740e0a34e280800000000000000
+      internalID: -9015016722209821665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_78
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1094
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b11699e73e6d3cd0800000000000000
+      internalID: -2576782225364872782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_79
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 1107
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7948466f637fee9d0800000000000000
+      internalID: -2742983307587976041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_80
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 1107
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b69a16207c692aa0800000000000000
+      internalID: -6185293384285251918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_81
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 1066
+        width: 37
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af2d9ab85ad4f0b0800000000000000
+      internalID: -5695687554093994080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_82
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1020
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc9d3006149026a0800000000000000
+      internalID: -6476013441944544060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_83
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1033
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbddccbb55ab6aad0800000000000000
+      internalID: -2691258849921540675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_84
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 1035
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5cfdf3d08fe92d0800000000000000
+      internalID: -3269903543634508292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_85
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 944
+        width: 188
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8457c17ebf5a94d0800000000000000
+      internalID: -3127081719698074481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_86
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 944
+        width: 42
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27bca2063a2e95f40800000000000000
+      internalID: 5717850393244519282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_87
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 944
+        width: 75
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec53e268ad12d5e0800000000000000
+      internalID: -1886412684864037660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_88
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 944
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae3ee2d105098260800000000000000
+      internalID: 7100211792918232745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_89
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 944
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7548468248fab90800000000000000
+      internalID: -7228413567886403650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_90
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 944
+        width: 15
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d98fcd3d1926160800000000000000
+      internalID: 7017331508528061775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_91
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 944
+        width: 78
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da279b6a190e226d0800000000000000
+      internalID: -3016601884212759891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_92
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 647
+        width: 253
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24492f3828ca0190800000000000000
+      internalID: -7995358113258978259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_93
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 647
+        width: 250
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b4574dc732174d0800000000000000
+      internalID: -3138688446253151392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_94
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 647
+        width: 251
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae4c6a469efa4660800000000000000
+      internalID: 7370983661592399526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_95
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 647
+        width: 250
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f93e2547d638e90800000000000000
+      internalID: -7024650647393558639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_96
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 647
+        width: 250
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd6c54b1c4ec77f0800000000000000
+      internalID: -613363928623452682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_97
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 647
+        width: 254
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08ef42ed6021cca0800000000000000
+      internalID: -5998477572360378357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_98
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 569
+        width: 192
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10fdf8158153af40800000000000000
+      internalID: 5738519982291939356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_99
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 569
+        width: 74
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29e5922c0e75a800800000000000000
+      internalID: 623042714045638958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_100
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 570
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3947be3df9ef350800000000000000
+      internalID: 6052450681769726947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_101
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 570
+        width: 76
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea3fe02800de2000800000000000000
+      internalID: 13176582259555042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_102
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 570
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89324c613bee9dae0800000000000000
+      internalID: -1523924545939692648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_103
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 569
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf490c50e6ff1f30800000000000000
+      internalID: 4548625592144711594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_104
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 569
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e91c43ab38d8d26f0800000000000000
+      internalID: -707753969523048034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_105
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 569
+        width: 162
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19dafb6906e9bac0800000000000000
+      internalID: -3838784279215941345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_106
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 569
+        width: 76
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd696cf824cec5500800000000000000
+      internalID: 386443438671173339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_107
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 490
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a51fb3a6da0e0a0800000000000000
+      internalID: -6854287961074083193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_108
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 394
+        width: 102
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d0dd3c5c9354560800000000000000
+      internalID: 7297302292781141271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_109
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 363
+        width: 74
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82285fa82be39b580800000000000000
+      internalID: -8810942259417218520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_110
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 471
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1253ca10b9ada60800000000000000
+      internalID: 7699636944429720043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_111
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 489
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d6063d850501100800000000000000
+      internalID: 76649536098954568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_112
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 329
+        width: 162
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024ff72aaece36920800000000000000
+      internalID: 2982487870742197280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_113
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 415
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a3060f8d3fcba00800000000000000
+      internalID: 773761349072206449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_114
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 406
+        width: 86
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb6605145f20e610800000000000000
+      internalID: 1648369501794102252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_115
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 458
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c037530e12cf90c0800000000000000
+      internalID: -4566718062969540412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_116
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 429
+        width: 78
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5129d7c7cd99d1260800000000000000
+      internalID: 7069976162302005781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_117
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 331
+        width: 168
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01b90fee929ee420800000000000000
+      internalID: 2661225641135419663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_118
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 454
+        width: 51
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c763b1844eda5730800000000000000
+      internalID: 3988744805805156295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_119
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 452
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296171a4137f60a70800000000000000
+      internalID: 8792987113555957394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_120
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 467
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a89ea8a9f3836900800000000000000
+      internalID: 676529477335816361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_121
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 450
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003d567ca75bb77e0800000000000000
+      internalID: -1766618889876811008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_122
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 459
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55fc7a5ecf453cb0800000000000000
+      internalID: -4884910473113438885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_123
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 466
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cadc00cb2be825050800000000000000
+      internalID: 5787845369434000812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_124
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 424
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795ac0798b7fa0a20800000000000000
+      internalID: 3029506071540311447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_125
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 424
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b1cb76ad35c0b40800000000000000
+      internalID: 5407789450073479978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_126
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 373
+        width: 82
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc9a0ffd42767920800000000000000
+      internalID: 2987701082123836667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_127
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 335
+        width: 99
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01e4ff115fcbbad0800000000000000
+      internalID: -2685324805460926194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_128
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 423
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5b844564b626b60800000000000000
+      internalID: 7737865059581867439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_129
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 428
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630204636efa69520800000000000000
+      internalID: 2708545629197443126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_130
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 430
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6d13eedc0118810800000000000000
+      internalID: 1765711005556528828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_131
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 340
+        width: 111
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7bdf2d3bcf48190800000000000000
+      internalID: -7960960392015005741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_132
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 395
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6424ec771ae15e10800000000000000
+      internalID: 2184784680851874924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_133
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 410
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdb3e9c7fa1f3b10800000000000000
+      internalID: 1963317614103215607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_134
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 394
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a22ace195e20b70800000000000000
+      internalID: 8863899431521626767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_135
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 410
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33d01a9e0f7d5df0800000000000000
+      internalID: -189855908588629186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_136
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 335
+        width: 86
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70dfb10cbbe60ad20800000000000000
+      internalID: 3287749480641461511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_137
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 335
+        width: 60
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3293fcb0824796410800000000000000
+      internalID: 1470834468658821411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_138
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 396
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43bcc5b83509fb870800000000000000
+      internalID: 8700831693597887284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_139
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 349
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54127cdc2a627e8c0800000000000000
+      internalID: -3970162065824865979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_140
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 353
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832221e61ca19c680800000000000000
+      internalID: -8734420584230673864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_141
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 344
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4892642b93ec8d0800000000000000
+      internalID: -2824256478470634323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_142
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 341
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988d3db9df9846f90800000000000000
+      internalID: -6961287401673860983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_143
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 341
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491e9acd1e28e61f0800000000000000
+      internalID: -1049757756549373548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_144
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 331
+        width: 80
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a89d8b1c98ec400800000000000000
+      internalID: 346365686477064757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_145
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 335
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbea16e636cf3c5c0800000000000000
+      internalID: -4196232923795312961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_146
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 335
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35efbcd298a584d90800000000000000
+      internalID: -7113336066206335405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_147
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 180
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6648f00a06675e0c0800000000000000
+      internalID: -4547098091386338202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_148
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 214
+        width: 78
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c0bb109920a0b20800000000000000
+      internalID: 3101294149580295246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_149
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 128
+        width: 166
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546227b80c5f863c0800000000000000
+      internalID: -4365969631413655995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_150
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 128
+        width: 167
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6379daa46556b170800000000000000
+      internalID: 8193830462898664303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_151
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 134
+        width: 159
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e085b56b8f20fd0800000000000000
+      internalID: -2377064191197966721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_152
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 134
+        width: 158
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3858053858bb3f770800000000000000
+      internalID: 8643458291962250627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_153
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 156
+        width: 387
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368f75d7f34e91b30800000000000000
+      internalID: 4258685883992504419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_154
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 223
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384b96e3bce6bce30800000000000000
+      internalID: 4524832069828326531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_155
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 0
+        width: 238
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdd1004168879e20800000000000000
+      internalID: 3357301998495063548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_156
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 195
+        width: 57
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2170cfdf4be22abd0800000000000000
+      internalID: -2620480678286063854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_157
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 199
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066a22dd9a9435a30800000000000000
+      internalID: 4202783871175140960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_158
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 179
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3444ec7d2888ea40800000000000000
+      internalID: 5397713882353779773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_159
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 181
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44764ef8166ae94f0800000000000000
+      internalID: -820035144178702524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_160
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 53
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38eb3173b584223d0800000000000000
+      internalID: -3232942025895330173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_161
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 52
+        width: 147
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046a6374f07fa6e50800000000000000
+      internalID: 6803521832087889472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_162
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 52
+        width: 73
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03dbdda7332e2a140800000000000000
+      internalID: 4729591269425003824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_163
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 53
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0046fede48caeb940800000000000000
+      internalID: 5313874297271313408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_164
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 52
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c687744b45bd7b480800000000000000
+      internalID: -8883390583116695444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_165
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 53
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af51bcae7193aa6f0800000000000000
+      internalID: -672662419452258822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_166
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 52
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5214d0d47f73f9fc0800000000000000
+      internalID: -3486006051272310491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_167
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 52
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288499b1499278350800000000000000
+      internalID: 6018825143098886274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_168
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 52
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858c9536094dcfd50800000000000000
+      internalID: 6772521656265590872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_169
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 52
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd22ddebe7d24710800000000000000
+      internalID: 1676139419642506687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_170
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 53
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24877713734dfce40800000000000000
+      internalID: 5678990988655687746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_171
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 52
+        width: 14
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db05da3371fac6070800000000000000
+      internalID: 8101042343918784701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_172
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 53
+        width: 71
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0d799ce241a7ed0800000000000000
+      internalID: -2415596058947628815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_173
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 53
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c20201dfa12b4910800000000000000
+      internalID: 1822587513211060933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_indikator status_ver 1-Photoroom_174
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 52
+        width: 72
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424d04b28fc691ea0800000000000000
+      internalID: -5901566023558966236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      scrap rush arena_indikator status_ver 1-Photoroom_0: 1857470842073998536
+      scrap rush arena_indikator status_ver 1-Photoroom_1: 6980182589712162226
+      scrap rush arena_indikator status_ver 1-Photoroom_10: -1603140509272014722
+      scrap rush arena_indikator status_ver 1-Photoroom_100: 6052450681769726947
+      scrap rush arena_indikator status_ver 1-Photoroom_101: 13176582259555042
+      scrap rush arena_indikator status_ver 1-Photoroom_102: -1523924545939692648
+      scrap rush arena_indikator status_ver 1-Photoroom_103: 4548625592144711594
+      scrap rush arena_indikator status_ver 1-Photoroom_104: -707753969523048034
+      scrap rush arena_indikator status_ver 1-Photoroom_105: -3838784279215941345
+      scrap rush arena_indikator status_ver 1-Photoroom_106: 386443438671173339
+      scrap rush arena_indikator status_ver 1-Photoroom_107: -6854287961074083193
+      scrap rush arena_indikator status_ver 1-Photoroom_108: 7297302292781141271
+      scrap rush arena_indikator status_ver 1-Photoroom_109: -8810942259417218520
+      scrap rush arena_indikator status_ver 1-Photoroom_11: 8172302739457207330
+      scrap rush arena_indikator status_ver 1-Photoroom_110: 7699636944429720043
+      scrap rush arena_indikator status_ver 1-Photoroom_111: 76649536098954568
+      scrap rush arena_indikator status_ver 1-Photoroom_112: 2982487870742197280
+      scrap rush arena_indikator status_ver 1-Photoroom_113: 773761349072206449
+      scrap rush arena_indikator status_ver 1-Photoroom_114: 1648369501794102252
+      scrap rush arena_indikator status_ver 1-Photoroom_115: -4566718062969540412
+      scrap rush arena_indikator status_ver 1-Photoroom_116: 7069976162302005781
+      scrap rush arena_indikator status_ver 1-Photoroom_117: 2661225641135419663
+      scrap rush arena_indikator status_ver 1-Photoroom_118: 3988744805805156295
+      scrap rush arena_indikator status_ver 1-Photoroom_119: 8792987113555957394
+      scrap rush arena_indikator status_ver 1-Photoroom_12: -4243847068429736779
+      scrap rush arena_indikator status_ver 1-Photoroom_120: 676529477335816361
+      scrap rush arena_indikator status_ver 1-Photoroom_121: -1766618889876811008
+      scrap rush arena_indikator status_ver 1-Photoroom_122: -4884910473113438885
+      scrap rush arena_indikator status_ver 1-Photoroom_123: 5787845369434000812
+      scrap rush arena_indikator status_ver 1-Photoroom_124: 3029506071540311447
+      scrap rush arena_indikator status_ver 1-Photoroom_125: 5407789450073479978
+      scrap rush arena_indikator status_ver 1-Photoroom_126: 2987701082123836667
+      scrap rush arena_indikator status_ver 1-Photoroom_127: -2685324805460926194
+      scrap rush arena_indikator status_ver 1-Photoroom_128: 7737865059581867439
+      scrap rush arena_indikator status_ver 1-Photoroom_129: 2708545629197443126
+      scrap rush arena_indikator status_ver 1-Photoroom_13: 4656169702662395879
+      scrap rush arena_indikator status_ver 1-Photoroom_130: 1765711005556528828
+      scrap rush arena_indikator status_ver 1-Photoroom_131: -7960960392015005741
+      scrap rush arena_indikator status_ver 1-Photoroom_132: 2184784680851874924
+      scrap rush arena_indikator status_ver 1-Photoroom_133: 1963317614103215607
+      scrap rush arena_indikator status_ver 1-Photoroom_134: 8863899431521626767
+      scrap rush arena_indikator status_ver 1-Photoroom_135: -189855908588629186
+      scrap rush arena_indikator status_ver 1-Photoroom_136: 3287749480641461511
+      scrap rush arena_indikator status_ver 1-Photoroom_137: 1470834468658821411
+      scrap rush arena_indikator status_ver 1-Photoroom_138: 8700831693597887284
+      scrap rush arena_indikator status_ver 1-Photoroom_139: -3970162065824865979
+      scrap rush arena_indikator status_ver 1-Photoroom_14: -2122533194801622502
+      scrap rush arena_indikator status_ver 1-Photoroom_140: -8734420584230673864
+      scrap rush arena_indikator status_ver 1-Photoroom_141: -2824256478470634323
+      scrap rush arena_indikator status_ver 1-Photoroom_142: -6961287401673860983
+      scrap rush arena_indikator status_ver 1-Photoroom_143: -1049757756549373548
+      scrap rush arena_indikator status_ver 1-Photoroom_144: 346365686477064757
+      scrap rush arena_indikator status_ver 1-Photoroom_145: -4196232923795312961
+      scrap rush arena_indikator status_ver 1-Photoroom_146: -7113336066206335405
+      scrap rush arena_indikator status_ver 1-Photoroom_147: -4547098091386338202
+      scrap rush arena_indikator status_ver 1-Photoroom_148: 3101294149580295246
+      scrap rush arena_indikator status_ver 1-Photoroom_149: -4365969631413655995
+      scrap rush arena_indikator status_ver 1-Photoroom_15: -6638580169298328701
+      scrap rush arena_indikator status_ver 1-Photoroom_150: 8193830462898664303
+      scrap rush arena_indikator status_ver 1-Photoroom_151: -2377064191197966721
+      scrap rush arena_indikator status_ver 1-Photoroom_152: 8643458291962250627
+      scrap rush arena_indikator status_ver 1-Photoroom_153: 4258685883992504419
+      scrap rush arena_indikator status_ver 1-Photoroom_154: 4524832069828326531
+      scrap rush arena_indikator status_ver 1-Photoroom_155: 3357301998495063548
+      scrap rush arena_indikator status_ver 1-Photoroom_156: -2620480678286063854
+      scrap rush arena_indikator status_ver 1-Photoroom_157: 4202783871175140960
+      scrap rush arena_indikator status_ver 1-Photoroom_158: 5397713882353779773
+      scrap rush arena_indikator status_ver 1-Photoroom_159: -820035144178702524
+      scrap rush arena_indikator status_ver 1-Photoroom_16: 725146515922406753
+      scrap rush arena_indikator status_ver 1-Photoroom_160: -3232942025895330173
+      scrap rush arena_indikator status_ver 1-Photoroom_161: 6803521832087889472
+      scrap rush arena_indikator status_ver 1-Photoroom_162: 4729591269425003824
+      scrap rush arena_indikator status_ver 1-Photoroom_163: 5313874297271313408
+      scrap rush arena_indikator status_ver 1-Photoroom_164: -8883390583116695444
+      scrap rush arena_indikator status_ver 1-Photoroom_165: -672662419452258822
+      scrap rush arena_indikator status_ver 1-Photoroom_166: -3486006051272310491
+      scrap rush arena_indikator status_ver 1-Photoroom_167: 6018825143098886274
+      scrap rush arena_indikator status_ver 1-Photoroom_168: 6772521656265590872
+      scrap rush arena_indikator status_ver 1-Photoroom_169: 1676139419642506687
+      scrap rush arena_indikator status_ver 1-Photoroom_17: -5148401121859956748
+      scrap rush arena_indikator status_ver 1-Photoroom_170: 5678990988655687746
+      scrap rush arena_indikator status_ver 1-Photoroom_171: 8101042343918784701
+      scrap rush arena_indikator status_ver 1-Photoroom_172: -2415596058947628815
+      scrap rush arena_indikator status_ver 1-Photoroom_173: 1822587513211060933
+      scrap rush arena_indikator status_ver 1-Photoroom_174: -5901566023558966236
+      scrap rush arena_indikator status_ver 1-Photoroom_18: -7525913486962134192
+      scrap rush arena_indikator status_ver 1-Photoroom_19: -7821197234855247867
+      scrap rush arena_indikator status_ver 1-Photoroom_2: -2056042461297995757
+      scrap rush arena_indikator status_ver 1-Photoroom_20: 1719337343863140161
+      scrap rush arena_indikator status_ver 1-Photoroom_21: 3553597496423524257
+      scrap rush arena_indikator status_ver 1-Photoroom_22: -1798791027049304403
+      scrap rush arena_indikator status_ver 1-Photoroom_23: 324513127466412591
+      scrap rush arena_indikator status_ver 1-Photoroom_24: 2150108111115520011
+      scrap rush arena_indikator status_ver 1-Photoroom_25: 2671223351604231428
+      scrap rush arena_indikator status_ver 1-Photoroom_26: 7934301699982676480
+      scrap rush arena_indikator status_ver 1-Photoroom_27: 5784384182862612107
+      scrap rush arena_indikator status_ver 1-Photoroom_28: -3455916613492925950
+      scrap rush arena_indikator status_ver 1-Photoroom_29: 6513776836460530810
+      scrap rush arena_indikator status_ver 1-Photoroom_3: -8185979350312402338
+      scrap rush arena_indikator status_ver 1-Photoroom_30: 883123965252010489
+      scrap rush arena_indikator status_ver 1-Photoroom_31: -9217019893760038061
+      scrap rush arena_indikator status_ver 1-Photoroom_32: 3770193111428918326
+      scrap rush arena_indikator status_ver 1-Photoroom_33: 5634748965865265940
+      scrap rush arena_indikator status_ver 1-Photoroom_34: -3629003187916990177
+      scrap rush arena_indikator status_ver 1-Photoroom_35: -813315049456136633
+      scrap rush arena_indikator status_ver 1-Photoroom_36: 8278197454941185277
+      scrap rush arena_indikator status_ver 1-Photoroom_37: 8813585865387365934
+      scrap rush arena_indikator status_ver 1-Photoroom_38: 8365250640481337439
+      scrap rush arena_indikator status_ver 1-Photoroom_39: -6175597530371433526
+      scrap rush arena_indikator status_ver 1-Photoroom_4: -6665629450402933675
+      scrap rush arena_indikator status_ver 1-Photoroom_40: -9057573994602873076
+      scrap rush arena_indikator status_ver 1-Photoroom_41: 3048737875134049901
+      scrap rush arena_indikator status_ver 1-Photoroom_42: -3128963217325022248
+      scrap rush arena_indikator status_ver 1-Photoroom_43: -1586208335933732916
+      scrap rush arena_indikator status_ver 1-Photoroom_44: -7061924181290927303
+      scrap rush arena_indikator status_ver 1-Photoroom_45: 2270968346516871563
+      scrap rush arena_indikator status_ver 1-Photoroom_46: 1443336643747297970
+      scrap rush arena_indikator status_ver 1-Photoroom_47: -6996951580018446605
+      scrap rush arena_indikator status_ver 1-Photoroom_48: 3379045733270897281
+      scrap rush arena_indikator status_ver 1-Photoroom_49: -881734549125887597
+      scrap rush arena_indikator status_ver 1-Photoroom_5: -3695677179841670422
+      scrap rush arena_indikator status_ver 1-Photoroom_50: 8263590264171381942
+      scrap rush arena_indikator status_ver 1-Photoroom_51: 3727749238667842357
+      scrap rush arena_indikator status_ver 1-Photoroom_52: -2589661866462136511
+      scrap rush arena_indikator status_ver 1-Photoroom_53: 4025372824163749991
+      scrap rush arena_indikator status_ver 1-Photoroom_54: -5742812592003950094
+      scrap rush arena_indikator status_ver 1-Photoroom_55: -9183678633332038640
+      scrap rush arena_indikator status_ver 1-Photoroom_56: -7572309966887079671
+      scrap rush arena_indikator status_ver 1-Photoroom_57: -8627583182948610215
+      scrap rush arena_indikator status_ver 1-Photoroom_58: -7673362647420933920
+      scrap rush arena_indikator status_ver 1-Photoroom_59: 2740005262737284933
+      scrap rush arena_indikator status_ver 1-Photoroom_6: 992322702145772509
+      scrap rush arena_indikator status_ver 1-Photoroom_60: -4458763302268477640
+      scrap rush arena_indikator status_ver 1-Photoroom_61: 3745266836251278608
+      scrap rush arena_indikator status_ver 1-Photoroom_62: -5237407186398770534
+      scrap rush arena_indikator status_ver 1-Photoroom_63: -4353954618406165616
+      scrap rush arena_indikator status_ver 1-Photoroom_64: -8832980195223989790
+      scrap rush arena_indikator status_ver 1-Photoroom_65: -1944422147030990287
+      scrap rush arena_indikator status_ver 1-Photoroom_66: -4576502859604155087
+      scrap rush arena_indikator status_ver 1-Photoroom_67: 8580955692933751352
+      scrap rush arena_indikator status_ver 1-Photoroom_68: -8175603261332865749
+      scrap rush arena_indikator status_ver 1-Photoroom_69: -7768386939805292880
+      scrap rush arena_indikator status_ver 1-Photoroom_7: -895310965209865038
+      scrap rush arena_indikator status_ver 1-Photoroom_70: 2462949094015106765
+      scrap rush arena_indikator status_ver 1-Photoroom_71: -457366321844834629
+      scrap rush arena_indikator status_ver 1-Photoroom_72: -4315587656330019074
+      scrap rush arena_indikator status_ver 1-Photoroom_73: -8851601414197419130
+      scrap rush arena_indikator status_ver 1-Photoroom_74: -2718685685829316231
+      scrap rush arena_indikator status_ver 1-Photoroom_75: 9185153226508170765
+      scrap rush arena_indikator status_ver 1-Photoroom_76: -3465502275966439737
+      scrap rush arena_indikator status_ver 1-Photoroom_77: -9015016722209821665
+      scrap rush arena_indikator status_ver 1-Photoroom_78: -2576782225364872782
+      scrap rush arena_indikator status_ver 1-Photoroom_79: -2742983307587976041
+      scrap rush arena_indikator status_ver 1-Photoroom_8: -2666533576446523602
+      scrap rush arena_indikator status_ver 1-Photoroom_80: -6185293384285251918
+      scrap rush arena_indikator status_ver 1-Photoroom_81: -5695687554093994080
+      scrap rush arena_indikator status_ver 1-Photoroom_82: -6476013441944544060
+      scrap rush arena_indikator status_ver 1-Photoroom_83: -2691258849921540675
+      scrap rush arena_indikator status_ver 1-Photoroom_84: -3269903543634508292
+      scrap rush arena_indikator status_ver 1-Photoroom_85: -3127081719698074481
+      scrap rush arena_indikator status_ver 1-Photoroom_86: 5717850393244519282
+      scrap rush arena_indikator status_ver 1-Photoroom_87: -1886412684864037660
+      scrap rush arena_indikator status_ver 1-Photoroom_88: 7100211792918232745
+      scrap rush arena_indikator status_ver 1-Photoroom_89: -7228413567886403650
+      scrap rush arena_indikator status_ver 1-Photoroom_9: -6426462432250674497
+      scrap rush arena_indikator status_ver 1-Photoroom_90: 7017331508528061775
+      scrap rush arena_indikator status_ver 1-Photoroom_91: -3016601884212759891
+      scrap rush arena_indikator status_ver 1-Photoroom_92: -7995358113258978259
+      scrap rush arena_indikator status_ver 1-Photoroom_93: -3138688446253151392
+      scrap rush arena_indikator status_ver 1-Photoroom_94: 7370983661592399526
+      scrap rush arena_indikator status_ver 1-Photoroom_95: -7024650647393558639
+      scrap rush arena_indikator status_ver 1-Photoroom_96: -613363928623452682
+      scrap rush arena_indikator status_ver 1-Photoroom_97: -5998477572360378357
+      scrap rush arena_indikator status_ver 1-Photoroom_98: 5738519982291939356
+      scrap rush arena_indikator status_ver 1-Photoroom_99: 623042714045638958
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

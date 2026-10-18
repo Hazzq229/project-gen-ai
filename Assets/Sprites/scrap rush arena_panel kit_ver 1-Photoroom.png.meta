@@ -1,0 +1,289 @@
+fileFormatVersion: 2
+guid: a98f712e4c9b3b9fe83cf06eb041e85f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2143838235266572990
+    second: scrap rush arena_panel kit_ver 1-Photoroom_0
+  - first:
+      213: -8179879514449406397
+    second: scrap rush arena_panel kit_ver 1-Photoroom_1
+  - first:
+      213: -1308042367331951370
+    second: scrap rush arena_panel kit_ver 1-Photoroom_2
+  - first:
+      213: -8154318578040787814
+    second: scrap rush arena_panel kit_ver 1-Photoroom_3
+  - first:
+      213: -1274778360851901607
+    second: scrap rush arena_panel kit_ver 1-Photoroom_4
+  - first:
+      213: 398186864436375128
+    second: scrap rush arena_panel kit_ver 1-Photoroom_5
+  - first:
+      213: 1716383040550159167
+    second: scrap rush arena_panel kit_ver 1-Photoroom_6
+  - first:
+      213: 2329128220478677452
+    second: scrap rush arena_panel kit_ver 1-Photoroom_7
+  - first:
+      213: -5545855246575886283
+    second: scrap rush arena_panel kit_ver 1-Photoroom_8
+  - first:
+      213: -558770871902723536
+    second: scrap rush arena_panel kit_ver 1-Photoroom_9
+  - first:
+      213: 4343561265881671457
+    second: scrap rush arena_panel kit_ver 1-Photoroom_10
+  - first:
+      213: -8121833643136941475
+    second: scrap rush arena_panel kit_ver 1-Photoroom_11
+  - first:
+      213: 8037953365515600848
+    second: scrap rush arena_panel kit_ver 1-Photoroom_12
+  - first:
+      213: 5772953601211874057
+    second: scrap rush arena_panel kit_ver 1-Photoroom_13
+  - first:
+      213: -913243735021245588
+    second: scrap rush arena_panel kit_ver 1-Photoroom_14
+  - first:
+      213: -6125350888903366245
+    second: scrap rush arena_panel kit_ver 1-Photoroom_15
+  - first:
+      213: -8582844906393294567
+    second: scrap rush arena_panel kit_ver 1-Photoroom_16
+  - first:
+      213: -4096581234165232833
+    second: scrap rush arena_panel kit_ver 1-Photoroom_17
+  - first:
+      213: -7520784125953238759
+    second: scrap rush arena_panel kit_ver 1-Photoroom_18
+  - first:
+      213: 5221090700154367523
+    second: scrap rush arena_panel kit_ver 1-Photoroom_19
+  - first:
+      213: -5656279274069101934
+    second: scrap rush arena_panel kit_ver 1-Photoroom_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: scrap rush arena_panel kit_ver 1-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 769
+        width: 519
+        height: 385
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 65, y: 96, z: 66, w: 91}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2e6f4348170cd10800000000000000
+      internalID: 2143838235266572990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_panel kit_ver 1-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 694
+        width: 267
+        height: 473
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 151, y: 164, z: 106, w: 186}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3469fb3abea3b7e80800000000000000
+      internalID: -8179879514449406397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_panel kit_ver 1-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 417
+        width: 439
+        height: 277
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 79, y: 70, z: 75, w: 74}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ee4f0f7d4a68500800000000000000
+      internalID: 398186864436375128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_panel kit_ver 1-Photoroom_19
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 36
+        width: 41
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32eebca445a057840800000000000000
+      internalID: 5221090700154367523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 90cdd77310e817ebd809add8088fbde5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      scrap rush arena_panel kit_ver 1-Photoroom_0: 2143838235266572990
+      scrap rush arena_panel kit_ver 1-Photoroom_1: -8179879514449406397
+      scrap rush arena_panel kit_ver 1-Photoroom_10: 4343561265881671457
+      scrap rush arena_panel kit_ver 1-Photoroom_11: -8121833643136941475
+      scrap rush arena_panel kit_ver 1-Photoroom_12: 8037953365515600848
+      scrap rush arena_panel kit_ver 1-Photoroom_13: 5772953601211874057
+      scrap rush arena_panel kit_ver 1-Photoroom_14: -913243735021245588
+      scrap rush arena_panel kit_ver 1-Photoroom_15: -6125350888903366245
+      scrap rush arena_panel kit_ver 1-Photoroom_16: -8582844906393294567
+      scrap rush arena_panel kit_ver 1-Photoroom_17: -4096581234165232833
+      scrap rush arena_panel kit_ver 1-Photoroom_18: -7520784125953238759
+      scrap rush arena_panel kit_ver 1-Photoroom_19: 5221090700154367523
+      scrap rush arena_panel kit_ver 1-Photoroom_2: -1308042367331951370
+      scrap rush arena_panel kit_ver 1-Photoroom_20: -5656279274069101934
+      scrap rush arena_panel kit_ver 1-Photoroom_3: -8154318578040787814
+      scrap rush arena_panel kit_ver 1-Photoroom_4: -1274778360851901607
+      scrap rush arena_panel kit_ver 1-Photoroom_5: 398186864436375128
+      scrap rush arena_panel kit_ver 1-Photoroom_6: 1716383040550159167
+      scrap rush arena_panel kit_ver 1-Photoroom_7: 2329128220478677452
+      scrap rush arena_panel kit_ver 1-Photoroom_8: -5545855246575886283
+      scrap rush arena_panel kit_ver 1-Photoroom_9: -558770871902723536
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,16 +1,30 @@
+using System;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
 {
     public static GameManager Instance { get; private set; }
 
-    public enum GameState { Start, Playing, GameOver }
-    public GameState currentState = GameState.Start;
+    public enum GameState
+    {
+        MainMenu,
+        Countdown,
+        Gameplay,
+        GameOver
+    }
 
-    public float distanceTraveled = 0f;
-    public PlayerController player;
+    public GameState CurrentState { get; private set; } = GameState.MainMenu;
 
-    void Awake()
+    public event Action<GameState> OnStateChanged;
+
+    [Header("Core References")]
+    [SerializeField] private RaceManager raceManager;
+    [SerializeField] private PlayerController playerController;
+    [SerializeField] private VehicleHealth playerHealth;
+    [SerializeField] private BoostSystem boostSystem;
+    [SerializeField] private OpponentSpawner opponentSpawner;
+
+    private void Awake()
     {
         if (Instance == null)
         {
@@ -22,22 +36,95 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    void Start()
+    private void Start()
     {
-        currentState = GameState.Playing;
-        distanceTraveled = 0f;
+        ChangeState(GameState.MainMenu);
     }
 
-    void Update()
+    public void ChangeState(GameState newState)
     {
-        if (currentState == GameState.Playing && player != null)
+        CurrentState = newState;
+        Debug.Log($"[GameManager] State berubah menjadi: {newState}");
+
+        switch (newState)
         {
-            distanceTraveled += player.currentSpeed * Time.deltaTime;
+            case GameState.MainMenu:
+                Time.timeScale = 0f;
+                break;
+            case GameState.Countdown:
+                Time.timeScale = 1f;
+                break;
+            case GameState.Gameplay:
+                Time.timeScale = 1f;
+                if (raceManager != null)
+                {
+                    raceManager.StartRace();
+                }
+                break;
+            case GameState.GameOver:
+                Time.timeScale = 0f;
+                break;
         }
+
+        OnStateChanged?.Invoke(newState);
     }
 
-    public void TriggerGameOver()
+    public void StartNewRace()
     {
-        currentState = GameState.GameOver;
+        ResetAllGameplaySystems();
+        ChangeState(GameState.Countdown);
+    }
+
+    public void ReturnToMainMenu()
+    {
+        ResetAllGameplaySystems();
+        ChangeState(GameState.MainMenu);
+    }
+
+    public void TriggerGameOver(bool isWin)
+    {
+        if (CurrentState == GameState.GameOver) return;
+
+        if (raceManager != null)
+        {
+            raceManager.EndRace(isWin ? RaceManager.RaceResult.Win : RaceManager.RaceResult.Lose);
+        }
+
+        ChangeState(GameState.GameOver);
+    }
+
+    private void ResetAllGameplaySystems()
+    {
+        Time.timeScale = 1f;
+
+        if (ScoreManager.Instance != null)
+        {
+            ScoreManager.Instance.ResetScore();
+        }
+
+        if (boostSystem != null)
+        {
+            boostSystem.ResetBoost();
+        }
+
+        if (playerHealth != null)
+        {
+            playerHealth.ResetHealth();
+        }
+
+        if (playerController != null)
+        {
+            playerController.ResetPlayer();
+        }
+
+        if (opponentSpawner != null)
+        {
+            opponentSpawner.ResetSpawner();
+        }
+
+        if (raceManager != null)
+        {
+            raceManager.ResetRace();
+        }
     }
 }

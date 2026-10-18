@@ -1,0 +1,791 @@
+fileFormatVersion: 2
+guid: 71aaf120f4ea58ba29364e7e49179e22
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5579256795571286442
+    second: scrap rush arena_button kit_ver 1-Photoroom_0
+  - first:
+      213: -5755833055334292789
+    second: scrap rush arena_button kit_ver 1-Photoroom_1
+  - first:
+      213: 4556388969982432328
+    second: scrap rush arena_button kit_ver 1-Photoroom_2
+  - first:
+      213: -4721398494276229549
+    second: scrap rush arena_button kit_ver 1-Photoroom_3
+  - first:
+      213: 3189882388899087940
+    second: scrap rush arena_button kit_ver 1-Photoroom_4
+  - first:
+      213: -4144022701524267776
+    second: scrap rush arena_button kit_ver 1-Photoroom_5
+  - first:
+      213: -2313091332276636437
+    second: scrap rush arena_button kit_ver 1-Photoroom_6
+  - first:
+      213: 8014378642429786609
+    second: scrap rush arena_button kit_ver 1-Photoroom_7
+  - first:
+      213: 2240924944417066968
+    second: scrap rush arena_button kit_ver 1-Photoroom_8
+  - first:
+      213: 2740206333387561094
+    second: scrap rush arena_button kit_ver 1-Photoroom_9
+  - first:
+      213: 6622083024386443682
+    second: scrap rush arena_button kit_ver 1-Photoroom_10
+  - first:
+      213: 7607911089191506332
+    second: scrap rush arena_button kit_ver 1-Photoroom_11
+  - first:
+      213: -1478795590756118225
+    second: scrap rush arena_button kit_ver 1-Photoroom_12
+  - first:
+      213: -4048232152867064633
+    second: scrap rush arena_button kit_ver 1-Photoroom_13
+  - first:
+      213: 3072969474381213744
+    second: scrap rush arena_button kit_ver 1-Photoroom_14
+  - first:
+      213: -5026594030309622316
+    second: scrap rush arena_button kit_ver 1-Photoroom_15
+  - first:
+      213: -3987736060572772949
+    second: scrap rush arena_button kit_ver 1-Photoroom_16
+  - first:
+      213: 3551978503689792919
+    second: scrap rush arena_button kit_ver 1-Photoroom_17
+  - first:
+      213: -1684664087101218182
+    second: scrap rush arena_button kit_ver 1-Photoroom_18
+  - first:
+      213: -4835138952905143127
+    second: scrap rush arena_button kit_ver 1-Photoroom_19
+  - first:
+      213: 6055823248890109982
+    second: scrap rush arena_button kit_ver 1-Photoroom_20
+  - first:
+      213: 6257631250229349319
+    second: scrap rush arena_button kit_ver 1-Photoroom_21
+  - first:
+      213: 9089078877873151382
+    second: scrap rush arena_button kit_ver 1-Photoroom_22
+  - first:
+      213: -7135511859730224064
+    second: scrap rush arena_button kit_ver 1-Photoroom_23
+  - first:
+      213: -2459922127047844816
+    second: scrap rush arena_button kit_ver 1-Photoroom_24
+  - first:
+      213: 7705833332247331407
+    second: scrap rush arena_button kit_ver 1-Photoroom_25
+  - first:
+      213: 800823816598099009
+    second: scrap rush arena_button kit_ver 1-Photoroom_26
+  - first:
+      213: -2140391563131203289
+    second: scrap rush arena_button kit_ver 1-Photoroom_27
+  - first:
+      213: 3230231622204593518
+    second: scrap rush arena_button kit_ver 1-Photoroom_28
+  - first:
+      213: -5095385986024164923
+    second: scrap rush arena_button kit_ver 1-Photoroom_29
+  - first:
+      213: -1171272061570405931
+    second: scrap rush arena_button kit_ver 1-Photoroom_30
+  - first:
+      213: 7189407348485391608
+    second: scrap rush arena_button kit_ver 1-Photoroom_31
+  - first:
+      213: 7685543416157283163
+    second: scrap rush arena_button kit_ver 1-Photoroom_32
+  - first:
+      213: 3322900831854601171
+    second: scrap rush arena_button kit_ver 1-Photoroom_33
+  - first:
+      213: 9659545001677803
+    second: scrap rush arena_button kit_ver 1-Photoroom_34
+  - first:
+      213: -335007482483752516
+    second: scrap rush arena_button kit_ver 1-Photoroom_35
+  - first:
+      213: 1366292616193485507
+    second: scrap rush arena_button kit_ver 1-Photoroom_36
+  - first:
+      213: -3618976464014907758
+    second: scrap rush arena_button kit_ver 1-Photoroom_37
+  - first:
+      213: 6072809500668742601
+    second: scrap rush arena_button kit_ver 1-Photoroom_38
+  - first:
+      213: -2034275290800409521
+    second: scrap rush arena_button kit_ver 1-Photoroom_39
+  - first:
+      213: 8690834981229303094
+    second: scrap rush arena_button kit_ver 1-Photoroom_40
+  - first:
+      213: -4095887970450655348
+    second: scrap rush arena_button kit_ver 1-Photoroom_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 1955
+        width: 413
+        height: 361
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1f5b2de708d6d40800000000000000
+      internalID: 5579256795571286442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1960
+        width: 391
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc22956f45c2f10b0800000000000000
+      internalID: -5755833055334292789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 1970
+        width: 367
+        height: 331
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8449f4e90ab8b3f30800000000000000
+      internalID: 4556388969982432328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 1970
+        width: 360
+        height: 328
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356e991a5193a7eb0800000000000000
+      internalID: -4721398494276229549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 1898
+        width: 36
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446ca99c12db44c20800000000000000
+      internalID: 3189882388899087940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1481
+        width: 374
+        height: 351
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68857d8542b270620800000000000000
+      internalID: 2740206333387561094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 1490
+        width: 349
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9c2b5ec6d56eb50800000000000000
+      internalID: 6622083024386443682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_11
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 1496
+        width: 327
+        height: 325
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91d302c3dab49960800000000000000
+      internalID: 7607911089191506332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_12
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 1494
+        width: 330
+        height: 328
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f215195ce334a7be0800000000000000
+      internalID: -1478795590756118225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_14
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1415
+        width: 67
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0307c16a47165aa20800000000000000
+      internalID: 3072969474381213744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_16
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1412
+        width: 227
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba55b8b4e27b8a8c0800000000000000
+      internalID: -3987736060572772949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_18
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1075
+        width: 412
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72697240fede98e0800000000000000
+      internalID: -1684664087101218182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_19
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1076
+        width: 391
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac4f607db226ecb0800000000000000
+      internalID: -4835138952905143127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_20
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 1075
+        width: 378
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10a5a4e82b9a0450800000000000000
+      internalID: 6055823248890109982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_21
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1075
+        width: 373
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cbcd4db77297d650800000000000000
+      internalID: 6257631250229349319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_26
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 552
+        width: 363
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144900ca4091d1b00800000000000000
+      internalID: 800823816598099009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_27
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 552
+        width: 350
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721525fa63dcb42e0800000000000000
+      internalID: -2140391563131203289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_28
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 552
+        width: 353
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e651dbfbb8614dc20800000000000000
+      internalID: 3230231622204593518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_29
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 552
+        width: 350
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1b685317d8949b0800000000000000
+      internalID: -5095385986024164923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_34
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 155
+        width: 398
+        height: 247
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be354841e41522000800000000000000
+      internalID: 9659545001677803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_35
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 154
+        width: 391
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb145793870d95bf0800000000000000
+      internalID: -335007482483752516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_36
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 154
+        width: 383
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3caa37f35eb06f210800000000000000
+      internalID: 1366292616193485507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrap rush arena_button kit_ver 1-Photoroom_37
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 154
+        width: 384
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29664e38410d6cdc0800000000000000
+      internalID: -3618976464014907758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 20cd49ba8facd512e97a3c05a8378886
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      scrap rush arena_button kit_ver 1-Photoroom_0: 5579256795571286442
+      scrap rush arena_button kit_ver 1-Photoroom_1: -5755833055334292789
+      scrap rush arena_button kit_ver 1-Photoroom_10: 6622083024386443682
+      scrap rush arena_button kit_ver 1-Photoroom_11: 7607911089191506332
+      scrap rush arena_button kit_ver 1-Photoroom_12: -1478795590756118225
+      scrap rush arena_button kit_ver 1-Photoroom_13: -4048232152867064633
+      scrap rush arena_button kit_ver 1-Photoroom_14: 3072969474381213744
+      scrap rush arena_button kit_ver 1-Photoroom_15: -5026594030309622316
+      scrap rush arena_button kit_ver 1-Photoroom_16: -3987736060572772949
+      scrap rush arena_button kit_ver 1-Photoroom_17: 3551978503689792919
+      scrap rush arena_button kit_ver 1-Photoroom_18: -1684664087101218182
+      scrap rush arena_button kit_ver 1-Photoroom_19: -4835138952905143127
+      scrap rush arena_button kit_ver 1-Photoroom_2: 4556388969982432328
+      scrap rush arena_button kit_ver 1-Photoroom_20: 6055823248890109982
+      scrap rush arena_button kit_ver 1-Photoroom_21: 6257631250229349319
+      scrap rush arena_button kit_ver 1-Photoroom_22: 9089078877873151382
+      scrap rush arena_button kit_ver 1-Photoroom_23: -7135511859730224064
+      scrap rush arena_button kit_ver 1-Photoroom_24: -2459922127047844816
+      scrap rush arena_button kit_ver 1-Photoroom_25: 7705833332247331407
+      scrap rush arena_button kit_ver 1-Photoroom_26: 800823816598099009
+      scrap rush arena_button kit_ver 1-Photoroom_27: -2140391563131203289
+      scrap rush arena_button kit_ver 1-Photoroom_28: 3230231622204593518
+      scrap rush arena_button kit_ver 1-Photoroom_29: -5095385986024164923
+      scrap rush arena_button kit_ver 1-Photoroom_3: -4721398494276229549
+      scrap rush arena_button kit_ver 1-Photoroom_30: -1171272061570405931
+      scrap rush arena_button kit_ver 1-Photoroom_31: 7189407348485391608
+      scrap rush arena_button kit_ver 1-Photoroom_32: 7685543416157283163
+      scrap rush arena_button kit_ver 1-Photoroom_33: 3322900831854601171
+      scrap rush arena_button kit_ver 1-Photoroom_34: 9659545001677803
+      scrap rush arena_button kit_ver 1-Photoroom_35: -335007482483752516
+      scrap rush arena_button kit_ver 1-Photoroom_36: 1366292616193485507
+      scrap rush arena_button kit_ver 1-Photoroom_37: -3618976464014907758
+      scrap rush arena_button kit_ver 1-Photoroom_38: 6072809500668742601
+      scrap rush arena_button kit_ver 1-Photoroom_39: -2034275290800409521
+      scrap rush arena_button kit_ver 1-Photoroom_4: 3189882388899087940
+      scrap rush arena_button kit_ver 1-Photoroom_40: 8690834981229303094
+      scrap rush arena_button kit_ver 1-Photoroom_41: -4095887970450655348
+      scrap rush arena_button kit_ver 1-Photoroom_5: -4144022701524267776
+      scrap rush arena_button kit_ver 1-Photoroom_6: -2313091332276636437
+      scrap rush arena_button kit_ver 1-Photoroom_7: 8014378642429786609
+      scrap rush arena_button kit_ver 1-Photoroom_8: 2240924944417066968
+      scrap rush arena_button kit_ver 1-Photoroom_9: 2740206333387561094
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

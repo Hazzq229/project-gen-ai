@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a372bee279526782f90b5a3baf32da0e, type: 3}
+  m_Name: ScavengerRacerEncounter_01
+  m_EditorClassIdentifier: Assembly-CSharp::RaceEncounterData
+  spawnDistance: 200
+  enemyPrefab: {fileID: 8863551289887907663, guid: 7902aa593e43e512989dd8912c4d269e, type: 3}
+  enemyID: ScavengerRacer_01
+  enemyType: 0
+  horizontalLane: 13
+  forwardSpeed: 50
+  health: 1
+  scoreReward: 100
+  isProgressBlocker: 0

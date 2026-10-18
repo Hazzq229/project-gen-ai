@@ -1,61 +1,150 @@
 using UnityEngine;
 
-[RequireComponent(typeof(Rigidbody2D))]
 public class PlayerController : MonoBehaviour
 {
-    public float maxSpeed = 15f;
-    public float acceleration = 8f;
-    public float deceleration = 4f;
-    public float turnSpeed = 10f;
+    [Header("Speed & Acceleration Setup")]
+    [Tooltip("Laju peningkatan kecepatan saat menahan tombol gas (W).")]
+    [SerializeField] private float acceleration = 15f;
 
-    public float currentSpeed { get; private set; }
+    [Tooltip("Laju pengurangan kecepatan saat menekan tombol rem (S) atau W+S bersamaan.")]
+    [SerializeField] private float brakeDeceleration = 25f;
 
-    private Rigidbody2D rb;
-    private Vector2 movementInput;
-    private Vector2 screenBounds;
+    [Tooltip("Laju perlambatan alami saat tidak ada input gas maupun rem.")]
+    [SerializeField] private float coastingDeceleration = 10f;
 
-    void Start()
+    [Tooltip("Batas kecepatan maksimum normal kendaraan.")]
+    [SerializeField] private float maxSpeed = 50f;
+
+    [Header("Horizontal Movement Setup")]
+    [Tooltip("Kecepatan pergerakan horizontal ke kiri (A) dan kanan (D).")]
+    [SerializeField] private float horizontalMoveSpeed = 12f;
+
+    [Tooltip("Batas minimum posisi X (sisi kiri lintasan).")]
+    [SerializeField] private float leftBoundary = -4f;
+
+    [Tooltip("Batas maksimum posisi X (sisi kanan lintasan).")]
+    [SerializeField] private float rightBoundary = 4f;
+
+    public float CurrentSpeed { get; private set; }
+
+    private float boostMaxSpeedMultiplier = 1.0f;
+    private Vector3 initialPosition;
+    private bool bufferedGasInput = false;
+
+    private void Awake()
     {
-        rb = GetComponent<Rigidbody2D>();
-        rb.gravityScale = 0f;
-
-        // Menghitung batas layar berdasarkan kamera utama
-        screenBounds = Camera.main.ScreenToWorldPoint(new Vector3(Screen.width, Screen.height, Camera.main.transform.position.z));
+        initialPosition = transform.position;
     }
 
-    void Update()
+    private void Update()
     {
-        movementInput.x = Input.GetAxisRaw("Horizontal");
-        movementInput.y = Input.GetAxisRaw("Vertical");
-
-        // Kalkulasi kecepatan vertikal (simulasi maju)
-        if (movementInput.y > 0)
+        // Selama countdown, buffer input gas W
+        if (GameManager.Instance != null && GameManager.Instance.CurrentState == GameManager.GameState.Countdown)
         {
-            currentSpeed = Mathf.MoveTowards(currentSpeed, maxSpeed, acceleration * Time.deltaTime);
+            bufferedGasInput = Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.UpArrow);
+            CurrentSpeed = 0f;
+            return;
         }
-        else if (movementInput.y < 0)
+
+        // Kunci input jika bukan dalam state Gameplay
+        if (GameManager.Instance != null && GameManager.Instance.CurrentState != GameManager.GameState.Gameplay)
         {
-            currentSpeed = Mathf.MoveTowards(currentSpeed, 0, (deceleration * 2) * Time.deltaTime); // Rem lebih kuat
+            CurrentSpeed = 0f;
+            return;
+        }
+
+        HandleLongitudinalMovement();
+        HandleHorizontalMovement();
+    }
+
+    public void SetBoostMultiplier(float multiplier)
+    {
+        boostMaxSpeedMultiplier = Mathf.Max(1.0f, multiplier);
+    }
+
+    private void HandleLongitudinalMovement()
+    {
+        bool isPressingGas = Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.UpArrow) || bufferedGasInput;
+        bool isPressingBrake = Input.GetKey(KeyCode.S) || Input.GetKey(KeyCode.DownArrow);
+
+        // Reset buffer setelah digunakan pertama kali
+        bufferedGasInput = false;
+
+        float effectiveMaxSpeed = maxSpeed * boostMaxSpeedMultiplier;
+
+        if (isPressingGas && isPressingBrake)
+        {
+            ApplyDeceleration(brakeDeceleration);
+        }
+        else if (isPressingGas)
+        {
+            CurrentSpeed += acceleration * Time.deltaTime;
+            if (CurrentSpeed > effectiveMaxSpeed)
+            {
+                CurrentSpeed = effectiveMaxSpeed;
+            }
+        }
+        else if (isPressingBrake)
+        {
+            ApplyDeceleration(brakeDeceleration);
         }
         else
         {
-            currentSpeed = Mathf.MoveTowards(currentSpeed, 0, deceleration * Time.deltaTime); // Deselerasi natural
+            ApplyDeceleration(coastingDeceleration);
         }
     }
 
-    void FixedUpdate()
+    private void ApplyDeceleration(float rate)
     {
-        // Pergerakan horizontal
-        Vector2 newPosition = rb.position + new Vector2(movementInput.x * turnSpeed * Time.fixedDeltaTime, 0);
+        if (CurrentSpeed > 0f)
+        {
+            CurrentSpeed -= rate * Time.deltaTime;
+            if (CurrentSpeed < 0f)
+            {
+                CurrentSpeed = 0f;
+            }
+        }
+    }
 
-        // Batasi posisi horizontal (kiri/kanan)
-        float objectWidth = transform.localScale.x / 2;
-        newPosition.x = Mathf.Clamp(newPosition.x, -screenBounds.x + objectWidth, screenBounds.x - objectWidth);
+    /// <summary>
+    /// Mengurangi kecepatan kendaraan secara instan saat menabrak sesuatu (misal: musuh).
+    /// </summary>
+    public void ApplySpeedPenalty(float penaltyAmount)
+    {
+        CurrentSpeed -= penaltyAmount;
+        if (CurrentSpeed < 0f)
+        {
+            CurrentSpeed = 0f;
+        }
+    }
 
-        // Pergerakan vertikal semu (pemain hanya bisa bergerak di area sepertiga bawah hingga tengah layar)
-        float verticalOffset = movementInput.y * (maxSpeed / 3) * Time.fixedDeltaTime;
-        newPosition.y = Mathf.Clamp(rb.position.y + verticalOffset, -screenBounds.y + 1f, 0f);
+    private void HandleHorizontalMovement()
+    {
+        float horizontalInput = 0f;
 
-        rb.MovePosition(newPosition);
+        if (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow))
+        {
+            horizontalInput -= 1f;
+        }
+        if (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow))
+        {
+            horizontalInput += 1f;
+        }
+
+        if (Mathf.Abs(horizontalInput) > 0.01f)
+        {
+            Vector3 currentPosition = transform.position;
+            currentPosition.x += horizontalInput * horizontalMoveSpeed * Time.deltaTime;
+            currentPosition.x = Mathf.Clamp(currentPosition.x, leftBoundary, rightBoundary);
+            transform.position = currentPosition;
+        }
+    }
+
+    public void ResetPlayer()
+    {
+        transform.position = initialPosition;
+        CurrentSpeed = 0f;
+        boostMaxSpeedMultiplier = 1.0f;
+        bufferedGasInput = false;
     }
 }
