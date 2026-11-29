@@ -827,7 +827,7 @@ MonoBehaviour:
   - {fileID: 343331954}
   scrollSpeedMultiplier: 1
   roadSegmentLength: 144
-  recycleYThreshold: -140
+  recycleYThreshold: -135
   raceManager: {fileID: 344138986}
 --- !u!1 &301864192
 GameObject:
