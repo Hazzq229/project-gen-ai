@@ -1,0 +1,473 @@
+fileFormatVersion: 2
+guid: 7fb5d213b0ca1cb329410b70fa909040
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -126835840463090010
+    second: Pixel-Art Blue Nitro Burst Animation_0
+  - first:
+      213: -9127909317159352448
+    second: Pixel-Art Blue Nitro Burst Animation_1
+  - first:
+      213: -4672972099640493572
+    second: Pixel-Art Blue Nitro Burst Animation_2
+  - first:
+      213: -2548666215433289786
+    second: Pixel-Art Blue Nitro Burst Animation_3
+  - first:
+      213: -3121193957106510460
+    second: Pixel-Art Blue Nitro Burst Animation_4
+  - first:
+      213: -1295109315381579193
+    second: Pixel-Art Blue Nitro Burst Animation_5
+  - first:
+      213: 470011468831452753
+    second: Pixel-Art Blue Nitro Burst Animation_6
+  - first:
+      213: 93935561515522859
+    second: Pixel-Art Blue Nitro Burst Animation_7
+  - first:
+      213: -1906759531145392780
+    second: Pixel-Art Blue Nitro Burst Animation_8
+  - first:
+      213: -608806480293958226
+    second: Pixel-Art Blue Nitro Burst Animation_9
+  - first:
+      213: -6686228111525882986
+    second: Pixel-Art Blue Nitro Burst Animation_10
+  - first:
+      213: -6390181214177483318
+    second: Pixel-Art Blue Nitro Burst Animation_11
+  - first:
+      213: 6987900306087376625
+    second: Pixel-Art Blue Nitro Burst Animation_12
+  - first:
+      213: -7871060036318799651
+    second: Pixel-Art Blue Nitro Burst Animation_13
+  - first:
+      213: 6289821302521476484
+    second: Pixel-Art Blue Nitro Burst Animation_14
+  - first:
+      213: -3689895230207132032
+    second: Pixel-Art Blue Nitro Burst Animation_15
+  - first:
+      213: -3042523110101747997
+    second: Pixel-Art Blue Nitro Burst Animation_16
+  - first:
+      213: 2232371772443640593
+    second: Pixel-Art Blue Nitro Burst Animation_17
+  - first:
+      213: 6648859511908419677
+    second: Pixel-Art Blue Nitro Burst Animation_18
+  - first:
+      213: -138749710399517032
+    second: Pixel-Art Blue Nitro Burst Animation_19
+  - first:
+      213: -5526531039268153617
+    second: Pixel-Art Blue Nitro Burst Animation_20
+  - first:
+      213: 5847067607614180793
+    second: Pixel-Art Blue Nitro Burst Animation_21
+  - first:
+      213: -1790309441694629658
+    second: Pixel-Art Blue Nitro Burst Animation_22
+  - first:
+      213: 1623877131855844211
+    second: Pixel-Art Blue Nitro Burst Animation_23
+  - first:
+      213: 1161463091253107951
+    second: Pixel-Art Blue Nitro Burst Animation_24
+  - first:
+      213: -7466162339215245615
+    second: Pixel-Art Blue Nitro Burst Animation_25
+  - first:
+      213: 6562027727547294976
+    second: Pixel-Art Blue Nitro Burst Animation_26
+  - first:
+      213: 2477091793334639629
+    second: Pixel-Art Blue Nitro Burst Animation_27
+  - first:
+      213: 5488242415906733547
+    second: Pixel-Art Blue Nitro Burst Animation_28
+  - first:
+      213: -376603589550256838
+    second: Pixel-Art Blue Nitro Burst Animation_29
+  - first:
+      213: 160976435542654365
+    second: Pixel-Art Blue Nitro Burst Animation_30
+  - first:
+      213: -1173801850905724864
+    second: Pixel-Art Blue Nitro Burst Animation_31
+  - first:
+      213: -6857654623808042797
+    second: Pixel-Art Blue Nitro Burst Animation_32
+  - first:
+      213: 3680382927247818046
+    second: Pixel-Art Blue Nitro Burst Animation_33
+  - first:
+      213: 6556057569661503820
+    second: Pixel-Art Blue Nitro Burst Animation_34
+  - first:
+      213: 6807558208611567992
+    second: Pixel-Art Blue Nitro Burst Animation_35
+  - first:
+      213: 5113389297558292220
+    second: Pixel-Art Blue Nitro Burst Animation_36
+  - first:
+      213: 5270573979330347266
+    second: Pixel-Art Blue Nitro Burst Animation_37
+  - first:
+      213: -3115953974530666878
+    second: Pixel-Art Blue Nitro Burst Animation_38
+  - first:
+      213: -3547839694025317019
+    second: Pixel-Art Blue Nitro Burst Animation_39
+  - first:
+      213: 3134669873900453210
+    second: Pixel-Art Blue Nitro Burst Animation_40
+  - first:
+      213: -2905496696355176349
+    second: Pixel-Art Blue Nitro Burst Animation_41
+  - first:
+      213: -5033598503841099841
+    second: Pixel-Art Blue Nitro Burst Animation_42
+  - first:
+      213: -7541642443071183440
+    second: Pixel-Art Blue Nitro Burst Animation_43
+  - first:
+      213: 2292923914409868849
+    second: Pixel-Art Blue Nitro Burst Animation_44
+  - first:
+      213: 4174696621629993430
+    second: Pixel-Art Blue Nitro Burst Animation_45
+  - first:
+      213: -3442004037350759210
+    second: Pixel-Art Blue Nitro Burst Animation_46
+  - first:
+      213: -7402816707239594322
+    second: Pixel-Art Blue Nitro Burst Animation_47
+  - first:
+      213: -7247435801273225306
+    second: Pixel-Art Blue Nitro Burst Animation_48
+  - first:
+      213: -2991983152388575956
+    second: Pixel-Art Blue Nitro Burst Animation_49
+  - first:
+      213: 3206417922620698022
+    second: Pixel-Art Blue Nitro Burst Animation_50
+  - first:
+      213: -6095653103852912042
+    second: Pixel-Art Blue Nitro Burst Animation_51
+  - first:
+      213: -6600668196144855027
+    second: Pixel-Art Blue Nitro Burst Animation_52
+  - first:
+      213: 3779604175259079974
+    second: Pixel-Art Blue Nitro Burst Animation_53
+  - first:
+      213: -3107093730549502419
+    second: Pixel-Art Blue Nitro Burst Animation_54
+  - first:
+      213: 8752840218082138158
+    second: Pixel-Art Blue Nitro Burst Animation_55
+  - first:
+      213: 1058190370594915236
+    second: Pixel-Art Blue Nitro Burst Animation_56
+  - first:
+      213: -2269907775301401239
+    second: Pixel-Art Blue Nitro Burst Animation_57
+  - first:
+      213: -3959842627075396889
+    second: Pixel-Art Blue Nitro Burst Animation_58
+  - first:
+      213: -7204534706591850788
+    second: Pixel-Art Blue Nitro Burst Animation_59
+  - first:
+      213: 6568420705006618285
+    second: Pixel-Art Blue Nitro Burst Animation_60
+  - first:
+      213: 4463026668348201027
+    second: Pixel-Art Blue Nitro Burst Animation_61
+  - first:
+      213: -298138570468275285
+    second: Pixel-Art Blue Nitro Burst Animation_62
+  - first:
+      213: -4437249016177391847
+    second: Pixel-Art Blue Nitro Burst Animation_63
+  - first:
+      213: -4877647128836815589
+    second: Pixel-Art Blue Nitro Burst Animation_64
+  - first:
+      213: 348297128360937182
+    second: Pixel-Art Blue Nitro Burst Animation_65
+  - first:
+      213: -7519394634615576162
+    second: Pixel-Art Blue Nitro Burst Animation_66
+  - first:
+      213: 5520133196769736171
+    second: Pixel-Art Blue Nitro Burst Animation_67
+  - first:
+      213: -7491115065603776640
+    second: Pixel-Art Blue Nitro Burst Animation_68
+  - first:
+      213: -4719479021492596215
+    second: Pixel-Art Blue Nitro Burst Animation_69
+  - first:
+      213: -5006425240158039592
+    second: Pixel-Art Blue Nitro Burst Animation_70
+  - first:
+      213: -8714617451317194619
+    second: Pixel-Art Blue Nitro Burst Animation_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel-Art Blue Nitro Burst Animation_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 0
+        width: 349
+        height: 608
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aec860a9736d3ef0800000000000000
+      internalID: -126835840463090010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Nitro Burst Animation_1
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0870db876d6235180800000000000000
+      internalID: -9127909317159352448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Nitro Burst Animation_2
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9fd9342a4462fb0800000000000000
+      internalID: -4672972099640493572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Nitro Burst Animation_3
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf3f0a949151acd0800000000000000
+      internalID: -2548666215433289786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Nitro Burst Animation_4
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485129ff1aa4fa4d0800000000000000
+      internalID: -3121193957106510460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Nitro Burst Animation_5
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742b16f70f8d60ee0800000000000000
+      internalID: -1295109315381579193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a15d52aa4746de6999257379569584ba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":362.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pixel-Art Blue Nitro Burst Animation_0: -126835840463090010
+      Pixel-Art Blue Nitro Burst Animation_1: -9127909317159352448
+      Pixel-Art Blue Nitro Burst Animation_2: -4672972099640493572
+      Pixel-Art Blue Nitro Burst Animation_3: -2548666215433289786
+      Pixel-Art Blue Nitro Burst Animation_4: -3121193957106510460
+      Pixel-Art Blue Nitro Burst Animation_5: -1295109315381579193
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,681 @@
+fileFormatVersion: 2
+guid: c68449df12f914e2db305f6d540b4032
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1595830216205694224
+    second: Retro Pixel Explosion Sprite Sheet_0
+  - first:
+      213: -5440890913070218229
+    second: Retro Pixel Explosion Sprite Sheet_1
+  - first:
+      213: -45822871789290210
+    second: Retro Pixel Explosion Sprite Sheet_2
+  - first:
+      213: -6273862703245349885
+    second: Retro Pixel Explosion Sprite Sheet_3
+  - first:
+      213: -7959307979838690997
+    second: Retro Pixel Explosion Sprite Sheet_4
+  - first:
+      213: -7367001395229252927
+    second: Retro Pixel Explosion Sprite Sheet_5
+  - first:
+      213: 8074521874680952980
+    second: Retro Pixel Explosion Sprite Sheet_6
+  - first:
+      213: 2432911456534157490
+    second: Retro Pixel Explosion Sprite Sheet_7
+  - first:
+      213: -3638784785758903383
+    second: Retro Pixel Explosion Sprite Sheet_8
+  - first:
+      213: -8935906204446936938
+    second: Retro Pixel Explosion Sprite Sheet_9
+  - first:
+      213: -2603900217772054798
+    second: Retro Pixel Explosion Sprite Sheet_10
+  - first:
+      213: 6596478656127442399
+    second: Retro Pixel Explosion Sprite Sheet_11
+  - first:
+      213: 248206813392075267
+    second: Retro Pixel Explosion Sprite Sheet_12
+  - first:
+      213: -2371642115256628850
+    second: Retro Pixel Explosion Sprite Sheet_13
+  - first:
+      213: 8123538466218483300
+    second: Retro Pixel Explosion Sprite Sheet_14
+  - first:
+      213: 6023970812082082948
+    second: Retro Pixel Explosion Sprite Sheet_15
+  - first:
+      213: 2519796930401585853
+    second: Retro Pixel Explosion Sprite Sheet_16
+  - first:
+      213: 5592126851786424416
+    second: Retro Pixel Explosion Sprite Sheet_17
+  - first:
+      213: 3017063635859120512
+    second: Retro Pixel Explosion Sprite Sheet_18
+  - first:
+      213: 8158684643725504075
+    second: Retro Pixel Explosion Sprite Sheet_19
+  - first:
+      213: -146132903944179183
+    second: Retro Pixel Explosion Sprite Sheet_20
+  - first:
+      213: -1212206890326286585
+    second: Retro Pixel Explosion Sprite Sheet_21
+  - first:
+      213: -5576982373128404250
+    second: Retro Pixel Explosion Sprite Sheet_22
+  - first:
+      213: -7178178273838395714
+    second: Retro Pixel Explosion Sprite Sheet_23
+  - first:
+      213: -1898944504725059155
+    second: Retro Pixel Explosion Sprite Sheet_24
+  - first:
+      213: -1314466690488282211
+    second: Retro Pixel Explosion Sprite Sheet_25
+  - first:
+      213: 2023259053445502263
+    second: Retro Pixel Explosion Sprite Sheet_26
+  - first:
+      213: 8406554979854516072
+    second: Retro Pixel Explosion Sprite Sheet_27
+  - first:
+      213: -6650522763468476074
+    second: Retro Pixel Explosion Sprite Sheet_28
+  - first:
+      213: 2277533005845750431
+    second: Retro Pixel Explosion Sprite Sheet_29
+  - first:
+      213: 4808211778802293342
+    second: Retro Pixel Explosion Sprite Sheet_30
+  - first:
+      213: 3256359446643141316
+    second: Retro Pixel Explosion Sprite Sheet_31
+  - first:
+      213: -9162983544248237023
+    second: Retro Pixel Explosion Sprite Sheet_32
+  - first:
+      213: -6426735468435363627
+    second: Retro Pixel Explosion Sprite Sheet_33
+  - first:
+      213: 1713187441531121157
+    second: Retro Pixel Explosion Sprite Sheet_34
+  - first:
+      213: -258467967782080590
+    second: Retro Pixel Explosion Sprite Sheet_35
+  - first:
+      213: -3404452419224696339
+    second: Retro Pixel Explosion Sprite Sheet_36
+  - first:
+      213: -8680968504248510331
+    second: Retro Pixel Explosion Sprite Sheet_37
+  - first:
+      213: -6522301303176599277
+    second: Retro Pixel Explosion Sprite Sheet_38
+  - first:
+      213: 1544058120641281875
+    second: Retro Pixel Explosion Sprite Sheet_39
+  - first:
+      213: -4865841380160673274
+    second: Retro Pixel Explosion Sprite Sheet_40
+  - first:
+      213: -6026458166841381146
+    second: Retro Pixel Explosion Sprite Sheet_41
+  - first:
+      213: -3272053690285996945
+    second: Retro Pixel Explosion Sprite Sheet_42
+  - first:
+      213: 1306719606445985181
+    second: Retro Pixel Explosion Sprite Sheet_43
+  - first:
+      213: -331547352790432763
+    second: Retro Pixel Explosion Sprite Sheet_44
+  - first:
+      213: 2455931921756215886
+    second: Retro Pixel Explosion Sprite Sheet_45
+  - first:
+      213: 4175649720112258840
+    second: Retro Pixel Explosion Sprite Sheet_46
+  - first:
+      213: 8036087958231735896
+    second: Retro Pixel Explosion Sprite Sheet_47
+  - first:
+      213: 1198491876129207970
+    second: Retro Pixel Explosion Sprite Sheet_48
+  - first:
+      213: -1338964657705603300
+    second: Retro Pixel Explosion Sprite Sheet_49
+  - first:
+      213: -1834126041743618794
+    second: Retro Pixel Explosion Sprite Sheet_50
+  - first:
+      213: 2125329591009799929
+    second: Retro Pixel Explosion Sprite Sheet_51
+  - first:
+      213: -308477943524240316
+    second: Retro Pixel Explosion Sprite Sheet_52
+  - first:
+      213: -2584513532254555692
+    second: Retro Pixel Explosion Sprite Sheet_53
+  - first:
+      213: 7851277470878402355
+    second: Retro Pixel Explosion Sprite Sheet_54
+  - first:
+      213: 1140062251773901476
+    second: Retro Pixel Explosion Sprite Sheet_55
+  - first:
+      213: -7184730406602107463
+    second: Retro Pixel Explosion Sprite Sheet_56
+  - first:
+      213: -2324086973970594367
+    second: Retro Pixel Explosion Sprite Sheet_57
+  - first:
+      213: -5386028659371908341
+    second: Retro Pixel Explosion Sprite Sheet_58
+  - first:
+      213: 1925161233142287838
+    second: Retro Pixel Explosion Sprite Sheet_59
+  - first:
+      213: -8779835433528494726
+    second: Retro Pixel Explosion Sprite Sheet_60
+  - first:
+      213: 4886022135818073094
+    second: Retro Pixel Explosion Sprite Sheet_61
+  - first:
+      213: -6334830063170646935
+    second: Retro Pixel Explosion Sprite Sheet_62
+  - first:
+      213: 999970050376734708
+    second: Retro Pixel Explosion Sprite Sheet_63
+  - first:
+      213: 8511422183320011665
+    second: Retro Pixel Explosion Sprite Sheet_64
+  - first:
+      213: 199163659568666502
+    second: Retro Pixel Explosion Sprite Sheet_65
+  - first:
+      213: -4290314410197501341
+    second: Retro Pixel Explosion Sprite Sheet_66
+  - first:
+      213: -2613969052038480802
+    second: Retro Pixel Explosion Sprite Sheet_67
+  - first:
+      213: 1467232062405362055
+    second: Retro Pixel Explosion Sprite Sheet_68
+  - first:
+      213: 6425958042988608840
+    second: Retro Pixel Explosion Sprite Sheet_69
+  - first:
+      213: 3244192338050359610
+    second: Retro Pixel Explosion Sprite Sheet_70
+  - first:
+      213: -8518003301140695986
+    second: Retro Pixel Explosion Sprite Sheet_71
+  - first:
+      213: 7861038986962740690
+    second: Retro Pixel Explosion Sprite Sheet_72
+  - first:
+      213: -8219728221653868505
+    second: Retro Pixel Explosion Sprite Sheet_73
+  - first:
+      213: -9126488963949520140
+    second: Retro Pixel Explosion Sprite Sheet_74
+  - first:
+      213: 937945084107689395
+    second: Retro Pixel Explosion Sprite Sheet_75
+  - first:
+      213: 435602846166278739
+    second: Retro Pixel Explosion Sprite Sheet_76
+  - first:
+      213: 114593809855458580
+    second: Retro Pixel Explosion Sprite Sheet_77
+  - first:
+      213: 1289217044453409698
+    second: Retro Pixel Explosion Sprite Sheet_78
+  - first:
+      213: 7070076504377655759
+    second: Retro Pixel Explosion Sprite Sheet_79
+  - first:
+      213: -8431980477176118046
+    second: Retro Pixel Explosion Sprite Sheet_80
+  - first:
+      213: 7125357017432190815
+    second: Retro Pixel Explosion Sprite Sheet_81
+  - first:
+      213: 377761866158731211
+    second: Retro Pixel Explosion Sprite Sheet_82
+  - first:
+      213: 7321560110741862589
+    second: Retro Pixel Explosion Sprite Sheet_83
+  - first:
+      213: -984984129024813891
+    second: Retro Pixel Explosion Sprite Sheet_84
+  - first:
+      213: 7143164343100643103
+    second: Retro Pixel Explosion Sprite Sheet_85
+  - first:
+      213: -282862796693701271
+    second: Retro Pixel Explosion Sprite Sheet_86
+  - first:
+      213: -1384449661186532575
+    second: Retro Pixel Explosion Sprite Sheet_87
+  - first:
+      213: 1665004082920998102
+    second: Retro Pixel Explosion Sprite Sheet_88
+  - first:
+      213: -7016278049777557945
+    second: Retro Pixel Explosion Sprite Sheet_89
+  - first:
+      213: 418817406349256736
+    second: Retro Pixel Explosion Sprite Sheet_90
+  - first:
+      213: -8272841687682490473
+    second: Retro Pixel Explosion Sprite Sheet_91
+  - first:
+      213: -2381030086320809940
+    second: Retro Pixel Explosion Sprite Sheet_92
+  - first:
+      213: 1412521089918167494
+    second: Retro Pixel Explosion Sprite Sheet_93
+  - first:
+      213: 977156182179689950
+    second: Retro Pixel Explosion Sprite Sheet_94
+  - first:
+      213: -5690441849343036751
+    second: Retro Pixel Explosion Sprite Sheet_95
+  - first:
+      213: -7536812148368596802
+    second: Retro Pixel Explosion Sprite Sheet_96
+  - first:
+      213: -1572799286310006650
+    second: Retro Pixel Explosion Sprite Sheet_97
+  - first:
+      213: 4804559008495177047
+    second: Retro Pixel Explosion Sprite Sheet_98
+  - first:
+      213: 1737278382359292245
+    second: Retro Pixel Explosion Sprite Sheet_99
+  - first:
+      213: 2037938689112412038
+    second: Retro Pixel Explosion Sprite Sheet_100
+  - first:
+      213: 8868092896561113505
+    second: Retro Pixel Explosion Sprite Sheet_101
+  - first:
+      213: -669192523744646120
+    second: Retro Pixel Explosion Sprite Sheet_102
+  - first:
+      213: -949356921928515411
+    second: Retro Pixel Explosion Sprite Sheet_103
+  - first:
+      213: 6862538365591837954
+    second: Retro Pixel Explosion Sprite Sheet_104
+  - first:
+      213: -818278137406286521
+    second: Retro Pixel Explosion Sprite Sheet_105
+  - first:
+      213: -7498405741161644631
+    second: Retro Pixel Explosion Sprite Sheet_106
+  - first:
+      213: 3920187387247732773
+    second: Retro Pixel Explosion Sprite Sheet_107
+  - first:
+      213: -7736667726745858329
+    second: Retro Pixel Explosion Sprite Sheet_108
+  - first:
+      213: 4456033241205915838
+    second: Retro Pixel Explosion Sprite Sheet_109
+  - first:
+      213: 8676474045054401265
+    second: Retro Pixel Explosion Sprite Sheet_110
+  - first:
+      213: 4122248132599428953
+    second: Retro Pixel Explosion Sprite Sheet_111
+  - first:
+      213: 3998974759530453865
+    second: Retro Pixel Explosion Sprite Sheet_112
+  - first:
+      213: 698526429353569877
+    second: Retro Pixel Explosion Sprite Sheet_113
+  - first:
+      213: -8670296733385188221
+    second: Retro Pixel Explosion Sprite Sheet_114
+  - first:
+      213: 7233022248568051504
+    second: Retro Pixel Explosion Sprite Sheet_115
+  - first:
+      213: 4737463317604197786
+    second: Retro Pixel Explosion Sprite Sheet_116
+  - first:
+      213: -6570447772509048456
+    second: Retro Pixel Explosion Sprite Sheet_117
+  - first:
+      213: -8633881795463737570
+    second: Retro Pixel Explosion Sprite Sheet_118
+  - first:
+      213: -6544542203543508513
+    second: Retro Pixel Explosion Sprite Sheet_119
+  - first:
+      213: 6848967560064253840
+    second: Retro Pixel Explosion Sprite Sheet_120
+  - first:
+      213: 765485618536015742
+    second: Retro Pixel Explosion Sprite Sheet_121
+  - first:
+      213: -6255773471789374706
+    second: Retro Pixel Explosion Sprite Sheet_122
+  - first:
+      213: 2275608998633331881
+    second: Retro Pixel Explosion Sprite Sheet_123
+  - first:
+      213: -6106432886042815338
+    second: Retro Pixel Explosion Sprite Sheet_124
+  - first:
+      213: -3263682526306042801
+    second: Retro Pixel Explosion Sprite Sheet_125
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Retro Pixel Explosion Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01576c66027852610800000000000000
+      internalID: 1595830216205694224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Explosion Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b048cc8aa821e74b0800000000000000
+      internalID: -5440890913070218229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Explosion Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d396447543d5ff0800000000000000
+      internalID: -45822871789290210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Explosion Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c2d7b9c13cee8a0800000000000000
+      internalID: -6273862703245349885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Explosion Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4968c3009bda8190800000000000000
+      internalID: -7959307979838690997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Explosion Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2ad89534723c990800000000000000
+      internalID: -7367001395229252927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Explosion Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498ba774dd67e0070800000000000000
+      internalID: 8074521874680952980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Explosion Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b852b0641073c120800000000000000
+      internalID: 2432911456534157490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 42a71108155feae7ab653a47db920823
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":443.0,"y":443.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Retro Pixel Explosion Sprite Sheet_0: 1595830216205694224
+      Retro Pixel Explosion Sprite Sheet_1: -5440890913070218229
+      Retro Pixel Explosion Sprite Sheet_2: -45822871789290210
+      Retro Pixel Explosion Sprite Sheet_3: -6273862703245349885
+      Retro Pixel Explosion Sprite Sheet_4: -7959307979838690997
+      Retro Pixel Explosion Sprite Sheet_5: -7367001395229252927
+      Retro Pixel Explosion Sprite Sheet_6: 8074521874680952980
+      Retro Pixel Explosion Sprite Sheet_7: 2432911456534157490
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -184,6 +184,7 @@ MonoBehaviour:
   spriteRenderer: {fileID: 5280641942515054239}
   damageFlashColor: {r: 1, g: 0, b: 0, a: 1}
   flashDuration: 0.15
+  destructionVFXPrefab: {fileID: 8374127738255706203, guid: 9e1980145752a9c02a18d45ffe52c805, type: 3}
 --- !u!114 &3776393447933610408
 MonoBehaviour:
   m_ObjectHideFlags: 0

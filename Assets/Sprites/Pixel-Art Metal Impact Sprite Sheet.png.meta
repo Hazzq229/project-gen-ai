@@ -1,0 +1,809 @@
+fileFormatVersion: 2
+guid: a3810af51364739618dd2aeebc5faa2a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -401262160703459550
+    second: Pixel-Art Metal Impact Sprite Sheet_0
+  - first:
+      213: -8920608582636674093
+    second: Pixel-Art Metal Impact Sprite Sheet_1
+  - first:
+      213: 5207741232131073746
+    second: Pixel-Art Metal Impact Sprite Sheet_2
+  - first:
+      213: -3985731020105495110
+    second: Pixel-Art Metal Impact Sprite Sheet_3
+  - first:
+      213: 6632908682393208802
+    second: Pixel-Art Metal Impact Sprite Sheet_4
+  - first:
+      213: -4275044299418572312
+    second: Pixel-Art Metal Impact Sprite Sheet_5
+  - first:
+      213: 1742659848386151555
+    second: Pixel-Art Metal Impact Sprite Sheet_6
+  - first:
+      213: 6294343367662119870
+    second: Pixel-Art Metal Impact Sprite Sheet_7
+  - first:
+      213: 8057951050914487388
+    second: Pixel-Art Metal Impact Sprite Sheet_8
+  - first:
+      213: 2633045936147838622
+    second: Pixel-Art Metal Impact Sprite Sheet_9
+  - first:
+      213: 7128900831148749239
+    second: Pixel-Art Metal Impact Sprite Sheet_10
+  - first:
+      213: 4184020113127495242
+    second: Pixel-Art Metal Impact Sprite Sheet_11
+  - first:
+      213: 5782300259321355372
+    second: Pixel-Art Metal Impact Sprite Sheet_12
+  - first:
+      213: -5542210735501264192
+    second: Pixel-Art Metal Impact Sprite Sheet_13
+  - first:
+      213: -1181834619988761943
+    second: Pixel-Art Metal Impact Sprite Sheet_14
+  - first:
+      213: -1176577195340705077
+    second: Pixel-Art Metal Impact Sprite Sheet_15
+  - first:
+      213: -5399435350884446297
+    second: Pixel-Art Metal Impact Sprite Sheet_16
+  - first:
+      213: -3353825109836373876
+    second: Pixel-Art Metal Impact Sprite Sheet_17
+  - first:
+      213: 416847618117144379
+    second: Pixel-Art Metal Impact Sprite Sheet_18
+  - first:
+      213: 287794902877367495
+    second: Pixel-Art Metal Impact Sprite Sheet_19
+  - first:
+      213: -2562695926246707644
+    second: Pixel-Art Metal Impact Sprite Sheet_20
+  - first:
+      213: 8561756078651750296
+    second: Pixel-Art Metal Impact Sprite Sheet_21
+  - first:
+      213: -3989135531266591981
+    second: Pixel-Art Metal Impact Sprite Sheet_22
+  - first:
+      213: 4385413526266243197
+    second: Pixel-Art Metal Impact Sprite Sheet_23
+  - first:
+      213: 4489052543964187031
+    second: Pixel-Art Metal Impact Sprite Sheet_24
+  - first:
+      213: -4842302091437413662
+    second: Pixel-Art Metal Impact Sprite Sheet_25
+  - first:
+      213: -77824015518324743
+    second: Pixel-Art Metal Impact Sprite Sheet_26
+  - first:
+      213: -2431545076164958656
+    second: Pixel-Art Metal Impact Sprite Sheet_27
+  - first:
+      213: -4103301529234918218
+    second: Pixel-Art Metal Impact Sprite Sheet_28
+  - first:
+      213: 2331402742531797253
+    second: Pixel-Art Metal Impact Sprite Sheet_29
+  - first:
+      213: -879820384213573430
+    second: Pixel-Art Metal Impact Sprite Sheet_30
+  - first:
+      213: 7385682141611835049
+    second: Pixel-Art Metal Impact Sprite Sheet_31
+  - first:
+      213: 6501004068965242819
+    second: Pixel-Art Metal Impact Sprite Sheet_32
+  - first:
+      213: 4715482243979793952
+    second: Pixel-Art Metal Impact Sprite Sheet_33
+  - first:
+      213: -8305861357018585196
+    second: Pixel-Art Metal Impact Sprite Sheet_34
+  - first:
+      213: -6023881477108461104
+    second: Pixel-Art Metal Impact Sprite Sheet_35
+  - first:
+      213: -3149044048986112972
+    second: Pixel-Art Metal Impact Sprite Sheet_36
+  - first:
+      213: 4352318449183627852
+    second: Pixel-Art Metal Impact Sprite Sheet_37
+  - first:
+      213: 4972505007024109147
+    second: Pixel-Art Metal Impact Sprite Sheet_38
+  - first:
+      213: 9176373935619731898
+    second: Pixel-Art Metal Impact Sprite Sheet_39
+  - first:
+      213: -5833826845763508679
+    second: Pixel-Art Metal Impact Sprite Sheet_40
+  - first:
+      213: -935785926319599790
+    second: Pixel-Art Metal Impact Sprite Sheet_41
+  - first:
+      213: 5528457748699083195
+    second: Pixel-Art Metal Impact Sprite Sheet_42
+  - first:
+      213: -5703590405414962860
+    second: Pixel-Art Metal Impact Sprite Sheet_43
+  - first:
+      213: 5151151091986926903
+    second: Pixel-Art Metal Impact Sprite Sheet_44
+  - first:
+      213: 7967804560236023791
+    second: Pixel-Art Metal Impact Sprite Sheet_45
+  - first:
+      213: 4974893691782852416
+    second: Pixel-Art Metal Impact Sprite Sheet_46
+  - first:
+      213: 7238854416007777482
+    second: Pixel-Art Metal Impact Sprite Sheet_47
+  - first:
+      213: 2577236262301530979
+    second: Pixel-Art Metal Impact Sprite Sheet_48
+  - first:
+      213: -8148738520071523676
+    second: Pixel-Art Metal Impact Sprite Sheet_49
+  - first:
+      213: -8993916674166095215
+    second: Pixel-Art Metal Impact Sprite Sheet_50
+  - first:
+      213: -6306265652907172276
+    second: Pixel-Art Metal Impact Sprite Sheet_51
+  - first:
+      213: 363195781691723961
+    second: Pixel-Art Metal Impact Sprite Sheet_52
+  - first:
+      213: -3697881384816770041
+    second: Pixel-Art Metal Impact Sprite Sheet_53
+  - first:
+      213: -4681060016810039115
+    second: Pixel-Art Metal Impact Sprite Sheet_54
+  - first:
+      213: 1120136576640692871
+    second: Pixel-Art Metal Impact Sprite Sheet_55
+  - first:
+      213: -7957614042614884765
+    second: Pixel-Art Metal Impact Sprite Sheet_56
+  - first:
+      213: 5156009671296463679
+    second: Pixel-Art Metal Impact Sprite Sheet_57
+  - first:
+      213: -4557219096846833563
+    second: Pixel-Art Metal Impact Sprite Sheet_58
+  - first:
+      213: 469091998234821065
+    second: Pixel-Art Metal Impact Sprite Sheet_59
+  - first:
+      213: -3772979646218453970
+    second: Pixel-Art Metal Impact Sprite Sheet_60
+  - first:
+      213: 6096167971245390224
+    second: Pixel-Art Metal Impact Sprite Sheet_61
+  - first:
+      213: -3602442034001956489
+    second: Pixel-Art Metal Impact Sprite Sheet_62
+  - first:
+      213: -6216912795066214789
+    second: Pixel-Art Metal Impact Sprite Sheet_63
+  - first:
+      213: 7796474615979523030
+    second: Pixel-Art Metal Impact Sprite Sheet_64
+  - first:
+      213: 2461634314336655062
+    second: Pixel-Art Metal Impact Sprite Sheet_65
+  - first:
+      213: -5993633163947440240
+    second: Pixel-Art Metal Impact Sprite Sheet_66
+  - first:
+      213: -138237435752463952
+    second: Pixel-Art Metal Impact Sprite Sheet_67
+  - first:
+      213: 8171590293607722086
+    second: Pixel-Art Metal Impact Sprite Sheet_68
+  - first:
+      213: 1314039684232390678
+    second: Pixel-Art Metal Impact Sprite Sheet_69
+  - first:
+      213: -5683531937829174721
+    second: Pixel-Art Metal Impact Sprite Sheet_70
+  - first:
+      213: 6447221318104180160
+    second: Pixel-Art Metal Impact Sprite Sheet_71
+  - first:
+      213: 2723782242034296677
+    second: Pixel-Art Metal Impact Sprite Sheet_72
+  - first:
+      213: 2630224294545875852
+    second: Pixel-Art Metal Impact Sprite Sheet_73
+  - first:
+      213: 1890820799202816441
+    second: Pixel-Art Metal Impact Sprite Sheet_74
+  - first:
+      213: 4470149677198689959
+    second: Pixel-Art Metal Impact Sprite Sheet_75
+  - first:
+      213: -2778131086399054265
+    second: Pixel-Art Metal Impact Sprite Sheet_76
+  - first:
+      213: -7660345373933131860
+    second: Pixel-Art Metal Impact Sprite Sheet_77
+  - first:
+      213: -5501201771217856965
+    second: Pixel-Art Metal Impact Sprite Sheet_78
+  - first:
+      213: 6239902453141305500
+    second: Pixel-Art Metal Impact Sprite Sheet_79
+  - first:
+      213: -3430048992607794756
+    second: Pixel-Art Metal Impact Sprite Sheet_80
+  - first:
+      213: 6800308021905362992
+    second: Pixel-Art Metal Impact Sprite Sheet_81
+  - first:
+      213: -1446235073433748573
+    second: Pixel-Art Metal Impact Sprite Sheet_82
+  - first:
+      213: 8401417881609147350
+    second: Pixel-Art Metal Impact Sprite Sheet_83
+  - first:
+      213: 4444020388705739997
+    second: Pixel-Art Metal Impact Sprite Sheet_84
+  - first:
+      213: 4429979151774674930
+    second: Pixel-Art Metal Impact Sprite Sheet_85
+  - first:
+      213: 7512051112652264710
+    second: Pixel-Art Metal Impact Sprite Sheet_86
+  - first:
+      213: 331723388498689762
+    second: Pixel-Art Metal Impact Sprite Sheet_87
+  - first:
+      213: 7601221219099793274
+    second: Pixel-Art Metal Impact Sprite Sheet_88
+  - first:
+      213: 6385969861198689013
+    second: Pixel-Art Metal Impact Sprite Sheet_89
+  - first:
+      213: 8687555369531797575
+    second: Pixel-Art Metal Impact Sprite Sheet_90
+  - first:
+      213: 2452475467607684102
+    second: Pixel-Art Metal Impact Sprite Sheet_91
+  - first:
+      213: 5863999469914676049
+    second: Pixel-Art Metal Impact Sprite Sheet_92
+  - first:
+      213: 6729621212805616410
+    second: Pixel-Art Metal Impact Sprite Sheet_93
+  - first:
+      213: -2149851291313767337
+    second: Pixel-Art Metal Impact Sprite Sheet_94
+  - first:
+      213: -6463109190759998043
+    second: Pixel-Art Metal Impact Sprite Sheet_95
+  - first:
+      213: -5759650590839501681
+    second: Pixel-Art Metal Impact Sprite Sheet_96
+  - first:
+      213: 5741604561736876937
+    second: Pixel-Art Metal Impact Sprite Sheet_97
+  - first:
+      213: 6382761603194178203
+    second: Pixel-Art Metal Impact Sprite Sheet_98
+  - first:
+      213: -6004302629795432165
+    second: Pixel-Art Metal Impact Sprite Sheet_99
+  - first:
+      213: -8186997413824998377
+    second: Pixel-Art Metal Impact Sprite Sheet_100
+  - first:
+      213: 4606145490262047530
+    second: Pixel-Art Metal Impact Sprite Sheet_101
+  - first:
+      213: -3710304359452995497
+    second: Pixel-Art Metal Impact Sprite Sheet_102
+  - first:
+      213: -7346873360868155417
+    second: Pixel-Art Metal Impact Sprite Sheet_103
+  - first:
+      213: -5011047397071806523
+    second: Pixel-Art Metal Impact Sprite Sheet_104
+  - first:
+      213: -451942765303795848
+    second: Pixel-Art Metal Impact Sprite Sheet_105
+  - first:
+      213: 5345197723392419513
+    second: Pixel-Art Metal Impact Sprite Sheet_106
+  - first:
+      213: 2114273884840121930
+    second: Pixel-Art Metal Impact Sprite Sheet_107
+  - first:
+      213: 3613747162386414206
+    second: Pixel-Art Metal Impact Sprite Sheet_108
+  - first:
+      213: 8145924600502714001
+    second: Pixel-Art Metal Impact Sprite Sheet_109
+  - first:
+      213: -8655858614706114505
+    second: Pixel-Art Metal Impact Sprite Sheet_110
+  - first:
+      213: -6975258251592185353
+    second: Pixel-Art Metal Impact Sprite Sheet_111
+  - first:
+      213: 4488078483076344911
+    second: Pixel-Art Metal Impact Sprite Sheet_112
+  - first:
+      213: 8950549098877644077
+    second: Pixel-Art Metal Impact Sprite Sheet_113
+  - first:
+      213: 6469570481214986926
+    second: Pixel-Art Metal Impact Sprite Sheet_114
+  - first:
+      213: -2276295606593228825
+    second: Pixel-Art Metal Impact Sprite Sheet_115
+  - first:
+      213: -2692307241624147302
+    second: Pixel-Art Metal Impact Sprite Sheet_116
+  - first:
+      213: -6221470162918822667
+    second: Pixel-Art Metal Impact Sprite Sheet_117
+  - first:
+      213: -5734624057760029282
+    second: Pixel-Art Metal Impact Sprite Sheet_118
+  - first:
+      213: 7445650452801134527
+    second: Pixel-Art Metal Impact Sprite Sheet_119
+  - first:
+      213: 2393913451152993489
+    second: Pixel-Art Metal Impact Sprite Sheet_120
+  - first:
+      213: 8829522293300968110
+    second: Pixel-Art Metal Impact Sprite Sheet_121
+  - first:
+      213: -2133284414692508702
+    second: Pixel-Art Metal Impact Sprite Sheet_122
+  - first:
+      213: 2846024391135934805
+    second: Pixel-Art Metal Impact Sprite Sheet_123
+  - first:
+      213: -7828181909242817701
+    second: Pixel-Art Metal Impact Sprite Sheet_124
+  - first:
+      213: -1771027927387003849
+    second: Pixel-Art Metal Impact Sprite Sheet_125
+  - first:
+      213: -1121065949196452712
+    second: Pixel-Art Metal Impact Sprite Sheet_126
+  - first:
+      213: -4795850721555935513
+    second: Pixel-Art Metal Impact Sprite Sheet_127
+  - first:
+      213: 8664630608243051851
+    second: Pixel-Art Metal Impact Sprite Sheet_128
+  - first:
+      213: 5798166166924488648
+    second: Pixel-Art Metal Impact Sprite Sheet_129
+  - first:
+      213: -6795378234589639458
+    second: Pixel-Art Metal Impact Sprite Sheet_130
+  - first:
+      213: 2570518403154726141
+    second: Pixel-Art Metal Impact Sprite Sheet_131
+  - first:
+      213: -1218704500480584175
+    second: Pixel-Art Metal Impact Sprite Sheet_132
+  - first:
+      213: 5230044152635577840
+    second: Pixel-Art Metal Impact Sprite Sheet_133
+  - first:
+      213: -8681482890765710185
+    second: Pixel-Art Metal Impact Sprite Sheet_134
+  - first:
+      213: 3168552004721885664
+    second: Pixel-Art Metal Impact Sprite Sheet_135
+  - first:
+      213: 3599881795494214369
+    second: Pixel-Art Metal Impact Sprite Sheet_136
+  - first:
+      213: -5678702455966174519
+    second: Pixel-Art Metal Impact Sprite Sheet_137
+  - first:
+      213: -2282879515812385847
+    second: Pixel-Art Metal Impact Sprite Sheet_138
+  - first:
+      213: -8019451442370406817
+    second: Pixel-Art Metal Impact Sprite Sheet_139
+  - first:
+      213: -1989512101500409228
+    second: Pixel-Art Metal Impact Sprite Sheet_140
+  - first:
+      213: -5677330379792643864
+    second: Pixel-Art Metal Impact Sprite Sheet_141
+  - first:
+      213: 2005388302795571346
+    second: Pixel-Art Metal Impact Sprite Sheet_142
+  - first:
+      213: -5176530816817899659
+    second: Pixel-Art Metal Impact Sprite Sheet_143
+  - first:
+      213: -2569115778230629770
+    second: Pixel-Art Metal Impact Sprite Sheet_144
+  - first:
+      213: 6969397435611700798
+    second: Pixel-Art Metal Impact Sprite Sheet_145
+  - first:
+      213: -6565506769432682727
+    second: Pixel-Art Metal Impact Sprite Sheet_146
+  - first:
+      213: 917908260984289727
+    second: Pixel-Art Metal Impact Sprite Sheet_147
+  - first:
+      213: 2322494689222931533
+    second: Pixel-Art Metal Impact Sprite Sheet_148
+  - first:
+      213: 2236481169316467870
+    second: Pixel-Art Metal Impact Sprite Sheet_149
+  - first:
+      213: -840676729705058215
+    second: Pixel-Art Metal Impact Sprite Sheet_150
+  - first:
+      213: -1468673927484414757
+    second: Pixel-Art Metal Impact Sprite Sheet_151
+  - first:
+      213: 2216276623260544745
+    second: Pixel-Art Metal Impact Sprite Sheet_152
+  - first:
+      213: 8803552931599678604
+    second: Pixel-Art Metal Impact Sprite Sheet_153
+  - first:
+      213: -8388359550415341274
+    second: Pixel-Art Metal Impact Sprite Sheet_154
+  - first:
+      213: 9060265258748328092
+    second: Pixel-Art Metal Impact Sprite Sheet_155
+  - first:
+      213: 3120073130343142364
+    second: Pixel-Art Metal Impact Sprite Sheet_156
+  - first:
+      213: 4029837971042957389
+    second: Pixel-Art Metal Impact Sprite Sheet_157
+  - first:
+      213: 2677634951215858058
+    second: Pixel-Art Metal Impact Sprite Sheet_158
+  - first:
+      213: 5470107664560871865
+    second: Pixel-Art Metal Impact Sprite Sheet_159
+  - first:
+      213: 4281739876937736330
+    second: Pixel-Art Metal Impact Sprite Sheet_160
+  - first:
+      213: 8838721172052551096
+    second: Pixel-Art Metal Impact Sprite Sheet_161
+  - first:
+      213: 4512603207942800135
+    second: Pixel-Art Metal Impact Sprite Sheet_162
+  - first:
+      213: 2783717473171581746
+    second: Pixel-Art Metal Impact Sprite Sheet_163
+  - first:
+      213: 7660000391472734389
+    second: Pixel-Art Metal Impact Sprite Sheet_164
+  - first:
+      213: -4006024021063969318
+    second: Pixel-Art Metal Impact Sprite Sheet_165
+  - first:
+      213: 8911317353792267995
+    second: Pixel-Art Metal Impact Sprite Sheet_166
+  - first:
+      213: 3138960435960855433
+    second: Pixel-Art Metal Impact Sprite Sheet_167
+  - first:
+      213: 9121388219145031190
+    second: Pixel-Art Metal Impact Sprite Sheet_168
+  - first:
+      213: -4712652582704367966
+    second: Pixel-Art Metal Impact Sprite Sheet_169
+  - first:
+      213: 2503608817132879513
+    second: Pixel-Art Metal Impact Sprite Sheet_170
+  - first:
+      213: -3381973063923383901
+    second: Pixel-Art Metal Impact Sprite Sheet_171
+  - first:
+      213: -2361281287685047235
+    second: Pixel-Art Metal Impact Sprite Sheet_172
+  - first:
+      213: 3936305551671173218
+    second: Pixel-Art Metal Impact Sprite Sheet_173
+  - first:
+      213: 8541335333826792401
+    second: Pixel-Art Metal Impact Sprite Sheet_174
+  - first:
+      213: -8926939111845271562
+    second: Pixel-Art Metal Impact Sprite Sheet_175
+  - first:
+      213: 3038818222145371857
+    second: Pixel-Art Metal Impact Sprite Sheet_176
+  - first:
+      213: 7004781553050634952
+    second: Pixel-Art Metal Impact Sprite Sheet_177
+  - first:
+      213: 642779030100768684
+    second: Pixel-Art Metal Impact Sprite Sheet_178
+  - first:
+      213: -3689556070383414350
+    second: Pixel-Art Metal Impact Sprite Sheet_179
+  - first:
+      213: 5445649516189699354
+    second: Pixel-Art Metal Impact Sprite Sheet_180
+  - first:
+      213: 3022720380732394097
+    second: Pixel-Art Metal Impact Sprite Sheet_181
+  - first:
+      213: -7606106914177013332
+    second: Pixel-Art Metal Impact Sprite Sheet_182
+  - first:
+      213: -3755271517527874963
+    second: Pixel-Art Metal Impact Sprite Sheet_183
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel-Art Metal Impact Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 26, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fe679d03e6e6af0800000000000000
+      internalID: -401262160703459550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Metal Impact Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3e3abe1c1a33480800000000000000
+      internalID: -8920608582636674093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Metal Impact Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6e35f0f0d954840800000000000000
+      internalID: 5207741232131073746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Metal Impact Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd4b5821c6dfa8c0800000000000000
+      internalID: -3985731020105495110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Metal Impact Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7c6a1dd43dc0c50800000000000000
+      internalID: 6632908682393208802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Metal Impact Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 36, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9e81e1cddfba4c0800000000000000
+      internalID: -4275044299418572312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2a5d74f4dba9575f6a7cbb3854a114d2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":362.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pixel-Art Metal Impact Sprite Sheet_0: -401262160703459550
+      Pixel-Art Metal Impact Sprite Sheet_1: -8920608582636674093
+      Pixel-Art Metal Impact Sprite Sheet_2: 5207741232131073746
+      Pixel-Art Metal Impact Sprite Sheet_3: -3985731020105495110
+      Pixel-Art Metal Impact Sprite Sheet_4: 6632908682393208802
+      Pixel-Art Metal Impact Sprite Sheet_5: -4275044299418572312
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

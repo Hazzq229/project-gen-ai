@@ -1,0 +1,698 @@
+fileFormatVersion: 2
+guid: 4fe0df7937ae2c69f9103e63b6fad373
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1707393713886450285
+    second: Pixel Art Attack Warning Frames_0
+  - first:
+      213: -2020118189623708311
+    second: Pixel Art Attack Warning Frames_1
+  - first:
+      213: -4907943534690898719
+    second: Pixel Art Attack Warning Frames_2
+  - first:
+      213: -5801985278091475671
+    second: Pixel Art Attack Warning Frames_3
+  - first:
+      213: 7503321583364010741
+    second: Pixel Art Attack Warning Frames_4
+  - first:
+      213: -356950719181174181
+    second: Pixel Art Attack Warning Frames_5
+  - first:
+      213: 8430356926625623574
+    second: Pixel Art Attack Warning Frames_6
+  - first:
+      213: -1767047748674302933
+    second: Pixel Art Attack Warning Frames_7
+  - first:
+      213: -6207718275676331243
+    second: Pixel Art Attack Warning Frames_8
+  - first:
+      213: -1072940793342353031
+    second: Pixel Art Attack Warning Frames_9
+  - first:
+      213: 7230243138225666613
+    second: Pixel Art Attack Warning Frames_10
+  - first:
+      213: -3290584506464572631
+    second: Pixel Art Attack Warning Frames_11
+  - first:
+      213: 6540513250019758169
+    second: Pixel Art Attack Warning Frames_12
+  - first:
+      213: 1413735577275371954
+    second: Pixel Art Attack Warning Frames_13
+  - first:
+      213: 3438254881108999797
+    second: Pixel Art Attack Warning Frames_14
+  - first:
+      213: -398272342007598189
+    second: Pixel Art Attack Warning Frames_15
+  - first:
+      213: 2306909673889643542
+    second: Pixel Art Attack Warning Frames_16
+  - first:
+      213: -5180509692506394641
+    second: Pixel Art Attack Warning Frames_17
+  - first:
+      213: 4088445025870424217
+    second: Pixel Art Attack Warning Frames_18
+  - first:
+      213: 3107868760330755948
+    second: Pixel Art Attack Warning Frames_19
+  - first:
+      213: 4751026548704389888
+    second: Pixel Art Attack Warning Frames_20
+  - first:
+      213: -1949046936938444360
+    second: Pixel Art Attack Warning Frames_21
+  - first:
+      213: -2426519257110692040
+    second: Pixel Art Attack Warning Frames_22
+  - first:
+      213: -64037044742425196
+    second: Pixel Art Attack Warning Frames_23
+  - first:
+      213: -3641165186606661189
+    second: Pixel Art Attack Warning Frames_24
+  - first:
+      213: 1694015116914611265
+    second: Pixel Art Attack Warning Frames_25
+  - first:
+      213: -2240857833942437215
+    second: Pixel Art Attack Warning Frames_26
+  - first:
+      213: -2540586154461775365
+    second: Pixel Art Attack Warning Frames_27
+  - first:
+      213: -9107755791857642670
+    second: Pixel Art Attack Warning Frames_28
+  - first:
+      213: -785074247858698147
+    second: Pixel Art Attack Warning Frames_29
+  - first:
+      213: -5254618355342102351
+    second: Pixel Art Attack Warning Frames_30
+  - first:
+      213: 461089489819161421
+    second: Pixel Art Attack Warning Frames_31
+  - first:
+      213: -7204167626406582928
+    second: Pixel Art Attack Warning Frames_32
+  - first:
+      213: -4693661828927211847
+    second: Pixel Art Attack Warning Frames_33
+  - first:
+      213: -7111092722717004674
+    second: Pixel Art Attack Warning Frames_34
+  - first:
+      213: -5664981569493886308
+    second: Pixel Art Attack Warning Frames_35
+  - first:
+      213: -2286459017442910032
+    second: Pixel Art Attack Warning Frames_36
+  - first:
+      213: 4579707766505664251
+    second: Pixel Art Attack Warning Frames_37
+  - first:
+      213: -2023386647581901932
+    second: Pixel Art Attack Warning Frames_38
+  - first:
+      213: 439164170720614694
+    second: Pixel Art Attack Warning Frames_39
+  - first:
+      213: 982654581248265474
+    second: Pixel Art Attack Warning Frames_40
+  - first:
+      213: -7724782439153243982
+    second: Pixel Art Attack Warning Frames_41
+  - first:
+      213: 8885733619710214117
+    second: Pixel Art Attack Warning Frames_42
+  - first:
+      213: 5396214204718979824
+    second: Pixel Art Attack Warning Frames_43
+  - first:
+      213: -5069850594198997424
+    second: Pixel Art Attack Warning Frames_44
+  - first:
+      213: 1275196939326738326
+    second: Pixel Art Attack Warning Frames_45
+  - first:
+      213: 1718493817581041378
+    second: Pixel Art Attack Warning Frames_46
+  - first:
+      213: -4183241406545869127
+    second: Pixel Art Attack Warning Frames_47
+  - first:
+      213: -5653371807504663887
+    second: Pixel Art Attack Warning Frames_48
+  - first:
+      213: -3237498667199861508
+    second: Pixel Art Attack Warning Frames_49
+  - first:
+      213: 3435565256797853249
+    second: Pixel Art Attack Warning Frames_50
+  - first:
+      213: 5680559303018331666
+    second: Pixel Art Attack Warning Frames_51
+  - first:
+      213: -1968730554698704975
+    second: Pixel Art Attack Warning Frames_52
+  - first:
+      213: 8868867030664086885
+    second: Pixel Art Attack Warning Frames_53
+  - first:
+      213: -8551931343184848459
+    second: Pixel Art Attack Warning Frames_54
+  - first:
+      213: -1453171061357526520
+    second: Pixel Art Attack Warning Frames_55
+  - first:
+      213: 8451362736424683227
+    second: Pixel Art Attack Warning Frames_56
+  - first:
+      213: -8996727029968538204
+    second: Pixel Art Attack Warning Frames_57
+  - first:
+      213: 754504515642506981
+    second: Pixel Art Attack Warning Frames_58
+  - first:
+      213: 1969068770648079943
+    second: Pixel Art Attack Warning Frames_59
+  - first:
+      213: -2872276025243966539
+    second: Pixel Art Attack Warning Frames_60
+  - first:
+      213: -8040775999920946063
+    second: Pixel Art Attack Warning Frames_61
+  - first:
+      213: -1511946792561753499
+    second: Pixel Art Attack Warning Frames_62
+  - first:
+      213: 1905734595061305601
+    second: Pixel Art Attack Warning Frames_63
+  - first:
+      213: 1187000465724832589
+    second: Pixel Art Attack Warning Frames_64
+  - first:
+      213: 8052738483463176954
+    second: Pixel Art Attack Warning Frames_65
+  - first:
+      213: -3915972780237548805
+    second: Pixel Art Attack Warning Frames_66
+  - first:
+      213: 9158937083230350187
+    second: Pixel Art Attack Warning Frames_67
+  - first:
+      213: 6060786838398571948
+    second: Pixel Art Attack Warning Frames_68
+  - first:
+      213: 6816961972911998285
+    second: Pixel Art Attack Warning Frames_69
+  - first:
+      213: -6125837448963855231
+    second: Pixel Art Attack Warning Frames_70
+  - first:
+      213: 452783493955777603
+    second: Pixel Art Attack Warning Frames_71
+  - first:
+      213: 1672407511811272004
+    second: Pixel Art Attack Warning Frames_72
+  - first:
+      213: -1310107145441280102
+    second: Pixel Art Attack Warning Frames_73
+  - first:
+      213: -5261836840316225185
+    second: Pixel Art Attack Warning Frames_74
+  - first:
+      213: 8623928393805060265
+    second: Pixel Art Attack Warning Frames_75
+  - first:
+      213: 7516868786525789071
+    second: Pixel Art Attack Warning Frames_76
+  - first:
+      213: 9101345415866150642
+    second: Pixel Art Attack Warning Frames_77
+  - first:
+      213: -6917370909667475500
+    second: Pixel Art Attack Warning Frames_78
+  - first:
+      213: 279887656550168614
+    second: Pixel Art Attack Warning Frames_79
+  - first:
+      213: -5262904431803228774
+    second: Pixel Art Attack Warning Frames_80
+  - first:
+      213: 3963452237270463593
+    second: Pixel Art Attack Warning Frames_81
+  - first:
+      213: -5613510042660881752
+    second: Pixel Art Attack Warning Frames_82
+  - first:
+      213: -5309410835768254487
+    second: Pixel Art Attack Warning Frames_83
+  - first:
+      213: -4017253366842152606
+    second: Pixel Art Attack Warning Frames_84
+  - first:
+      213: 2377653477413190319
+    second: Pixel Art Attack Warning Frames_85
+  - first:
+      213: -6106341222880923030
+    second: Pixel Art Attack Warning Frames_86
+  - first:
+      213: 1142660354032666295
+    second: Pixel Art Attack Warning Frames_87
+  - first:
+      213: 2763877439256385689
+    second: Pixel Art Attack Warning Frames_88
+  - first:
+      213: 9180762964747127158
+    second: Pixel Art Attack Warning Frames_89
+  - first:
+      213: -3826306015276683545
+    second: Pixel Art Attack Warning Frames_90
+  - first:
+      213: 3561617144228649584
+    second: Pixel Art Attack Warning Frames_91
+  - first:
+      213: 6810262592697810005
+    second: Pixel Art Attack Warning Frames_92
+  - first:
+      213: 1035528130422344931
+    second: Pixel Art Attack Warning Frames_93
+  - first:
+      213: 4543788069544084672
+    second: Pixel Art Attack Warning Frames_94
+  - first:
+      213: -661541681600202344
+    second: Pixel Art Attack Warning Frames_95
+  - first:
+      213: 5359503133875525269
+    second: Pixel Art Attack Warning Frames_96
+  - first:
+      213: -4418683136795466740
+    second: Pixel Art Attack Warning Frames_97
+  - first:
+      213: 4811816382850834209
+    second: Pixel Art Attack Warning Frames_98
+  - first:
+      213: -2493963882376041425
+    second: Pixel Art Attack Warning Frames_99
+  - first:
+      213: 3541197178863971023
+    second: Pixel Art Attack Warning Frames_100
+  - first:
+      213: 4086998412963802305
+    second: Pixel Art Attack Warning Frames_101
+  - first:
+      213: 6222811311533000595
+    second: Pixel Art Attack Warning Frames_102
+  - first:
+      213: 6652666144856358833
+    second: Pixel Art Attack Warning Frames_103
+  - first:
+      213: -2016596505693757185
+    second: Pixel Art Attack Warning Frames_104
+  - first:
+      213: -6569422547792804793
+    second: Pixel Art Attack Warning Frames_105
+  - first:
+      213: 3612491210224338050
+    second: Pixel Art Attack Warning Frames_106
+  - first:
+      213: 1287906059230249602
+    second: Pixel Art Attack Warning Frames_107
+  - first:
+      213: 6768047893246477139
+    second: Pixel Art Attack Warning Frames_108
+  - first:
+      213: -206021735240707806
+    second: Pixel Art Attack Warning Frames_109
+  - first:
+      213: -3362519994483984079
+    second: Pixel Art Attack Warning Frames_110
+  - first:
+      213: -7055330702652533731
+    second: Pixel Art Attack Warning Frames_111
+  - first:
+      213: -5066692511840678465
+    second: Pixel Art Attack Warning Frames_112
+  - first:
+      213: 1956730589297275868
+    second: Pixel Art Attack Warning Frames_113
+  - first:
+      213: -5616713626616236897
+    second: Pixel Art Attack Warning Frames_114
+  - first:
+      213: 2301510681315480200
+    second: Pixel Art Attack Warning Frames_115
+  - first:
+      213: 7659753925045104984
+    second: Pixel Art Attack Warning Frames_116
+  - first:
+      213: -6985701624618883149
+    second: Pixel Art Attack Warning Frames_117
+  - first:
+      213: -6489922906692869950
+    second: Pixel Art Attack Warning Frames_118
+  - first:
+      213: -3264980329485244176
+    second: Pixel Art Attack Warning Frames_119
+  - first:
+      213: -411983699883054042
+    second: Pixel Art Attack Warning Frames_120
+  - first:
+      213: -6850134792609264597
+    second: Pixel Art Attack Warning Frames_121
+  - first:
+      213: -832719742381213976
+    second: Pixel Art Attack Warning Frames_122
+  - first:
+      213: -7918541928253418676
+    second: Pixel Art Attack Warning Frames_123
+  - first:
+      213: 6849051646856368553
+    second: Pixel Art Attack Warning Frames_124
+  - first:
+      213: -3254787790538167333
+    second: Pixel Art Attack Warning Frames_125
+  - first:
+      213: 2788809468335602508
+    second: Pixel Art Attack Warning Frames_126
+  - first:
+      213: -908711166924771948
+    second: Pixel Art Attack Warning Frames_127
+  - first:
+      213: -618945841213421364
+    second: Pixel Art Attack Warning Frames_128
+  - first:
+      213: -7381211736226887822
+    second: Pixel Art Attack Warning Frames_129
+  - first:
+      213: -7615633827368351156
+    second: Pixel Art Attack Warning Frames_130
+  - first:
+      213: -4745640052273483588
+    second: Pixel Art Attack Warning Frames_131
+  - first:
+      213: -5973422390347066340
+    second: Pixel Art Attack Warning Frames_132
+  - first:
+      213: 6619966293878415827
+    second: Pixel Art Attack Warning Frames_133
+  - first:
+      213: 1390604654111167994
+    second: Pixel Art Attack Warning Frames_134
+  - first:
+      213: -2022322082091531255
+    second: Pixel Art Attack Warning Frames_135
+  - first:
+      213: -479386153739407233
+    second: Pixel Art Attack Warning Frames_136
+  - first:
+      213: -8772855569272956407
+    second: Pixel Art Attack Warning Frames_137
+  - first:
+      213: 2123449762033737154
+    second: Pixel Art Attack Warning Frames_138
+  - first:
+      213: 5207422660302725527
+    second: Pixel Art Attack Warning Frames_139
+  - first:
+      213: 2932310655568735226
+    second: Pixel Art Attack Warning Frames_140
+  - first:
+      213: 5189481511625013237
+    second: Pixel Art Attack Warning Frames_141
+  - first:
+      213: -2239305696511067091
+    second: Pixel Art Attack Warning Frames_142
+  - first:
+      213: 363378334288295813
+    second: Pixel Art Attack Warning Frames_143
+  - first:
+      213: -6065860216787603319
+    second: Pixel Art Attack Warning Frames_144
+  - first:
+      213: -780764011492053079
+    second: Pixel Art Attack Warning Frames_145
+  - first:
+      213: -3513564508819694398
+    second: Pixel Art Attack Warning Frames_146
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Attack Warning Frames_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62dfef5981e1b710800000000000000
+      internalID: 1707393713886450285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Attack Warning Frames_1
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9657c27a53917f3e0800000000000000
+      internalID: -2020118189623708311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Attack Warning Frames_2
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ece21dcb5b73ebb0800000000000000
+      internalID: -4907943534690898719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Attack Warning Frames_3
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925cf4b31253b7fa0800000000000000
+      internalID: -5801985278091475671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Attack Warning Frames_4
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2feebc937212860800000000000000
+      internalID: 7503321583364010741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Attack Warning Frames_5
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ac2ec463bdb0bf0800000000000000
+      internalID: -356950719181174181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 439abeb90aa1934b09421d8ff291a324
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":362.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pixel Art Attack Warning Frames_0: 1707393713886450285
+      Pixel Art Attack Warning Frames_1: -2020118189623708311
+      Pixel Art Attack Warning Frames_2: -4907943534690898719
+      Pixel Art Attack Warning Frames_3: -5801985278091475671
+      Pixel Art Attack Warning Frames_4: 7503321583364010741
+      Pixel Art Attack Warning Frames_5: -356950719181174181
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
